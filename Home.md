@@ -12,8 +12,10 @@ SageWorks is a medium granularity framework that manages and aggregates AWS® Se
 <em>All the power and none of the pain so that your team can Do Science Faster!</em>
 </p>
 
+### Getting Started with SageWorks
+- [Initial Setup and Video Tutorial](Getting-Started-with-SageWorks)
 
-Deeper Dives on the SageWorks Framework:
+### Deeper Dives on the SageWorks Framework:
 - [AWS Service Broker](AWS-Service-Broker)
 - [Classes and Components](Classes-and-Components)
 - [SageWorks Applications](Applications)
