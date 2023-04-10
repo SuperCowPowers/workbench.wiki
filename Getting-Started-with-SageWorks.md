@@ -27,6 +27,4 @@ To follow along with the 'Getting Started' video below you will need to start th
   ```
 
 ## SageWorks: Getting Started Video
-The video is an informal screen capture + chatting while I'm coding. The video show creating an entire AWS ML Pipeline, from data ingestion, to feature sets, to models and endpoints.
-[SageWorks Getting Started](https://drive.google.com/file/d/1iO7IuQtTYdx4BtQjxv9lI1aVJ2ZcAo43/view?usp=sharing)
-
+[SageWorks: Getting Started](https://drive.google.com/file/d/1iO7IuQtTYdx4BtQjxv9lI1aVJ2ZcAo43/view?usp=sharing): This video is an informal screen capture + chatting while I'm coding. The video demonstrates creating an entire AWS ML Pipeline, from data ingestion, to feature sets, to models and endpoints.
