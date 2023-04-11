@@ -1,9 +1,5 @@
 Welcome to SageWorks, a medium granularity Python API for organizing and managing your AWS Machine Learning Systems.
 
-**Flexible and Scalable:** From laptop, to Lambda, to Step Functions, to ultra-scalable AWS/EMR (Elastic MapReduce)
-
-**Secure and Robust:** All data/metadata is stored within your AWS account, SageWorks Python Classes/APIs that provide usability and visibility into a large set of AWS Services.
-
 **Note:** This onboarding procedure will be optimized going forward. Right now it's a bit clunky and all users are cautioned that the SageWorks software is currently in ALPHA mode. Please contact us at [sageworks@supercowpowers.com](mailto:sageworks@supercowpowers.com) for **free** support during our Alpha development phase.
 
 ### Onboarding SageWorks to your AWS Account
