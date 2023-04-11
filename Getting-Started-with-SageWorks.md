@@ -5,10 +5,11 @@ Welcome to SageWorks, a medium granularity Python API for organizing and managin
 ### Onboarding SageWorks to your AWS Account
 - Create a S3 bucket for SageWorks
 - Create a 'SageWorks-Execution-Role' under your AWS Account.
-   - AWSGlueServiceRole
-   - AmazonSageMakerFullAccess
-   - Read/Write to S3 bucket created above
+   - `AWSGlueServiceRole`
+   - `AmazonSageMakerFullAccess`
+   - Read/Write to S3 bucket created above (see details at bottom of page)
 - Assign members of the data science team 'assume-role' privileges under 'Trust Relationships'
+  - If you need more info see 'AWS Role Details' below
 - Edit SageWorks Configuration file
   - sageworks/sageworks_config.ini
 
@@ -30,3 +31,54 @@ To follow along with the 'Getting Started' video below you will need to start th
 
 ## SageWorks: Getting Started Video
 [SageWorks: Getting Started](https://drive.google.com/file/d/1iO7IuQtTYdx4BtQjxv9lI1aVJ2ZcAo43/view?usp=sharing): This video is an informal screen capture + chatting while I'm coding. The video demonstrates creating an entire AWS ML Pipeline, from data ingestion, to feature sets, to models and endpoints.
+
+
+## SageWorks-ExecutionRole Details
+This provides details on setting up the `SageWorks-ExecutionRole`. Please contact us for support if you have questions/issues, you can also reach us on [Discord](https://discord.gg/WHAJuz8sw8) for questions and advice on using SageWorks within your organization.
+
+- Make a new role called `SageWorks-ExecutionRole`
+- Attach Policy `AWSGlueServiceRole`
+- Attach Policy `AmazonSageMakerFullAccess`
+- Add Customer Inline Policy `SageWorkArtifactsS3FullAccess` 
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": [
+                "s3:*",
+                "s3-object-lambda:*"
+            ],
+            "Resource": [
+                "arn:aws:s3:::<name of bucket for sageworks>"
+            ]
+        }
+    ]
+}
+```
+
+The Trust Relationship for the SageWorks-ExecutionRole should look like
+
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Principal": {
+                "Service": "sagemaker.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+        },
+        {
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "arn:aws:iam::<account-id>:user/<name-of-user-thats-going-to-use-sageworks"
+            },
+            "Action": "sts:AssumeRole"
+        }
+    ]
+}
+```
+if you have more than one user using SageWorks (which is normal/good).. just repeat the bottom section below for each new user
