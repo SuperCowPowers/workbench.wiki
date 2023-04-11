@@ -13,7 +13,13 @@ Welcome to SageWorks, a medium granularity Python API for organizing and managin
    - AmazonSageMakerFullAccess
    - Read/Write to S3 bucket created above
 - Assign members of the data science team 'assume-role' privileges under 'Trust Relationships'
-- Edit SageWorks Configuration file (TBD)
+- Edit SageWorks Configuration file
+  - sageworks/sageworks_config.ini
+
+### Redis
+In the config file above you can specific any Redis DB or just spin up a local one
+- docker run --name my_redis -p 6379:6379 redis
+- docker start my_redis
 
 ### Installing SageWorks
 To follow along with the 'Getting Started' video below you will need to start the SageWorks AWS Dashboard Web Interface
