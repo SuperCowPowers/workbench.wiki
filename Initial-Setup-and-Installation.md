@@ -29,6 +29,17 @@ To follow along with the 'Getting Started' video below you will need to start th
   python aws_dashboard.py
   ```
 
+## AWS Account Setup Check
+After setting up SageWorks config/AWS Account you can run this test/checking script. If the results end with `INFO AWS Account Clamp: AOK!` you're in good shape. If not feel free to contact us on [Discord](https://discord.gg/WHAJuz8sw8) and we'll get it straightened out for you :)
+
+```
+❯ cd src/sageworks/aws_service_broker/
+❯ python aws_account_check.py
+<lot of print outs for various checks>
+2023-04-12 11:17:09 (aws_account_check.py:48) INFO AWS Account Clamp: AOK!
+```
+
+
 ## SageWorks: Getting Started Video
 [SageWorks: Getting Started](https://drive.google.com/file/d/1iO7IuQtTYdx4BtQjxv9lI1aVJ2ZcAo43/view?usp=sharing): This video is an informal screen capture + chatting while I'm coding. The video demonstrates creating an entire AWS ML Pipeline, from data ingestion, to feature sets, to models and endpoints.
 
