@@ -2,7 +2,7 @@ Welcome to SageWorks, a medium granularity Python API for organizing and managin
 
 **Note:** This onboarding procedure will be optimized going forward. Right now it's a bit clunky and all users are cautioned that the SageWorks software is currently in ALPHA mode. Please contact us at [sageworks@supercowpowers.com](mailto:sageworks@supercowpowers.com) for **free** support during our Alpha development phase.
 
-### Onboarding SageWorks to your AWS Account
+## Onboarding SageWorks to your AWS Account
 - Create a S3 bucket for SageWorks
 - Create a 'SageWorks-Execution-Role' under your AWS Account.
    - `AWSGlueServiceRole`
@@ -13,12 +13,12 @@ Welcome to SageWorks, a medium granularity Python API for organizing and managin
 - Edit SageWorks Configuration file
   - sageworks/sageworks_config.ini
 
-### Redis
+## Redis
 In the config file above you can specific any Redis DB or just spin up a local one
 - docker run --name my_redis -p 6379:6379 redis
 - docker start my_redis
 
-### Installing SageWorks
+## Installing SageWorks
 To follow along with the 'Getting Started' video below you will need to start the SageWorks AWS Dashboard Web Interface
 - Clone this repository (https://github.com/SuperCowPowers/sageworks)
 - Install SageWorks into your Python VirtualENV (Python 3.10 or newer is required)
