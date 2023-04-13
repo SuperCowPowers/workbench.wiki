@@ -10,8 +10,10 @@ Welcome to SageWorks,
    - Read/Write to S3 bucket created above (see details at bottom of page)
 - Assign members of the data science team 'assume-role' privileges under 'Trust Relationships'
   - If you need more info see 'AWS Role Details' below
-- Edit SageWorks Configuration file
-  - sageworks/sageworks_config.ini
+- Copy the SageWorks Configuration file
+  - `mkdir ~/.config/sageworks`
+  - `cp sageworks/config/sageworks_config.ini ~/.config/sageworks/.`
+- Edit the configuration file to set the values for your AWS Account
 
 ## Redis
 In the config file above you can specific any Redis DB or just spin up a local one
