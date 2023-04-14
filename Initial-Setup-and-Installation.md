@@ -2,7 +2,7 @@ Welcome to SageWorks,
 
 **Note:** This onboarding procedure will be optimized going forward. Right now it's a bit clunky and all users are cautioned that the SageWorks software is currently in ALPHA mode. Please join our [Discord](https://discord.gg/WHAJuz8sw8) for questions and issues.
 
-If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel free to contacts via [Discord](https://discord.gg/WHAJuz8sw8) or email [sageworks@supercowpowers.com](mailto:sageworks@supercowpowers.com) and the SCP team will provide **free** setup and support for new SageWorks users.
+If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel free to contact us via [Discord](https://discord.gg/WHAJuz8sw8) or email [sageworks@supercowpowers.com](mailto:sageworks@supercowpowers.com) and the SCP team will provide **free** setup and support for new SageWorks users.
 
 ## Onboarding SageWorks to your AWS Account
 - Create a S3 bucket for SageWorks
