@@ -43,11 +43,6 @@ After setting up SageWorks config/AWS Account you can run this test/checking scr
 2023-04-12 11:17:09 (aws_account_check.py:48) INFO AWS Account Clamp: AOK!
 ```
 
-
-## SageWorks: Getting Started Video
-[SageWorks: Getting Started](https://drive.google.com/file/d/1iO7IuQtTYdx4BtQjxv9lI1aVJ2ZcAo43/view?usp=sharing): This video is an informal screen capture + chatting while I'm coding. The video demonstrates creating an entire AWS ML Pipeline, from data ingestion, to feature sets, to models and endpoints.
-
-
 ## SageWorks-ExecutionRole Details
 This provides details on setting up the `SageWorks-ExecutionRole`. Please contact us for support if you have questions/issues, you can also reach us on [Discord](https://discord.gg/WHAJuz8sw8) for questions and advice on using SageWorks within your organization.
 
