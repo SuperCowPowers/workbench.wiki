@@ -78,6 +78,10 @@ This provides details on setting up the `SageWorks-ExecutionRole`. Please contac
 }
 ```
 
+Here's a screenshot example
+<img width="1068" alt="Screenshot 2023-04-17 at 2 10 19 PM" src="https://user-images.githubusercontent.com/4806709/232599313-d6864a7a-3370-483e-a357-73cd6244c9cb.png">
+
+
 The Trust Relationship for the SageWorks-ExecutionRole should look like
 
 ```
