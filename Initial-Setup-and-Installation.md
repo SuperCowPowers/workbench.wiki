@@ -7,11 +7,9 @@ If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel fr
 ## Onboarding SageWorks to your AWS Account
 - Create a S3 bucket for SageWorks
 - Create a 'SageWorks-ExecutionRole' under your AWS Account.
-   - `AWSGlueServiceRole`
-   - `AmazonSageMakerFullAccess`
-   - Read/Write to S3 bucket created above (see details at bottom of page)
-- Assign members of the data science team 'assume-role' privileges under 'Trust Relationships'
-  - If you need more info see 'AWS Role Details' below
+   - See [SageWorks ExecutionRole Details](#sageworks-executionrole-details)
+
+## Changing Configuration
 - Copy the SageWorks Configuration file
   - `mkdir ~/.config/sageworks`
   - `cp sageworks/config/sageworks_config.ini ~/.config/sageworks/.`
