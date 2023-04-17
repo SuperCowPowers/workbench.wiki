@@ -6,7 +6,7 @@ If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel fr
 
 ## Onboarding SageWorks to your AWS Account
 - Create a S3 bucket for SageWorks
-- Create a 'SageWorks-Execution-Role' under your AWS Account.
+- Create a 'SageWorks-ExecutionRole' under your AWS Account.
    - `AWSGlueServiceRole`
    - `AmazonSageMakerFullAccess`
    - Read/Write to S3 bucket created above (see details at bottom of page)
