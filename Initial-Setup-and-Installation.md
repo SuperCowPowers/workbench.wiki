@@ -61,7 +61,17 @@ This provides details on setting up the `SageWorks-ExecutionRole`. Please contac
                 "s3-object-lambda:*"
             ],
             "Resource": [
-                "arn:aws:s3:::<name of bucket for sageworks>"
+                "arn:aws:s3:::*sageworks-artifacts*"
+            ]
+        },
+        {
+            "Effect": "Allow",
+            "Action": [
+                "s3:*",
+                "s3-object-lambda:*"
+            ],
+            "Resource": [
+                "arn:aws:s3:::aws-athena-query-results*"
             ]
         }
     ]
@@ -84,7 +94,7 @@ The Trust Relationship for the SageWorks-ExecutionRole should look like
         {
             "Effect": "Allow",
             "Principal": {
-                "AWS": "arn:aws:iam::<account-id>:user/<name-of-user-thats-going-to-use-sageworks"
+                "AWS": "arn:aws:iam::<account-id>:user/<name-of-user-thats-going-to-use-sageworks>"
             },
             "Action": "sts:AssumeRole"
         }
