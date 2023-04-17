@@ -28,7 +28,7 @@ If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel fr
   ```
   > vi ~/.config/sageworks/sageworks_config.ini
   [SAGEWORKS_AWS]
-  S3_BUCKET=s3://<put name of S3 bucket for SageWorks>>
+  S3_BUCKET=s3://<name of S3 bucket for SageWorks>
   SAGEWORKS_ROLE=SageWorks-ExecutionRole
 
   [SAGEWORKS_REDIS]
