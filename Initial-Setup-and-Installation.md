@@ -61,7 +61,7 @@ This provides details on setting up the `SageWorks-ExecutionRole`. Please contac
                 "s3-object-lambda:*"
             ],
             "Resource": [
-                "arn:aws:s3:::*sageworks-artifacts*"
+                "arn:aws:s3:::<sageworks_s3_bucket>"
             ]
         },
         {
