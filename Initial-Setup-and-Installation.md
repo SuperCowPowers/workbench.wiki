@@ -14,7 +14,7 @@ If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel fr
   ```
   git clone https://github.com/SuperCowPowers/sageworks.git
   ```
-- Install SageWorks into your Python VirtualENV (Python 3.10 is required)
+- Install SageWorks into your Python Environment (Python 3.10 or newer is required)
   ```
   cd sageworks
   pip install -e .
