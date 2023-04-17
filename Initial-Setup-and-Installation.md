@@ -9,6 +9,14 @@ If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel fr
 - Create a 'SageWorks-ExecutionRole' under your AWS Account.
    - See [SageWorks ExecutionRole Details](#sageworks-executionrole-details)
 
+## Download/Clone SageWorks Repository and Install SageWorks
+- Clone this repository (https://github.com/SuperCowPowers/sageworks)
+- Install SageWorks into your Python VirtualENV (Python 3.10 is required)
+  ```
+  cd sageworks
+  pip install -e .
+  ```
+
 ## Changing Configuration
 - Copy the SageWorks Configuration file
   - `mkdir ~/.config/sageworks`
@@ -20,17 +28,6 @@ In the config file above you can specific any Redis DB or just spin up a local o
 - docker run --name my_redis -p 6379:6379 redis
 - docker start my_redis
 
-## Installing SageWorks
-To follow along with the 'Getting Started' video below you will need to start the SageWorks AWS Dashboard Web Interface
-- Clone this repository (https://github.com/SuperCowPowers/sageworks)
-- Install SageWorks into your Python VirtualENV (Python 3.10 or newer is required)
-  ```
-  cd sageworks
-  pip install -e .
-  cd applications/aws_dashboard
-  python aws_dashboard.py
-  ```
-
 ## AWS Account Setup Check
 After setting up SageWorks config/AWS Account you can run this test/checking script. If the results end with `INFO AWS Account Clamp: AOK!` you're in good shape. If not feel free to contact us on [Discord](https://discord.gg/WHAJuz8sw8) and we'll get it straightened out for you :)
 
@@ -40,6 +37,12 @@ After setting up SageWorks config/AWS Account you can run this test/checking scr
 <lot of print outs for various checks>
 2023-04-12 11:17:09 (aws_account_check.py:48) INFO AWS Account Clamp: AOK!
 ```
+
+## Running the SageWorks AWS Dashboard Web Interface
+  ```
+  cd applications/aws_dashboarh
+  python aws_dashboard.py
+  ```
 
 ## SageWorks-ExecutionRole Details
 This provides details on setting up the `SageWorks-ExecutionRole`. Please contact us for support if you have questions/issues, you can also reach us on [Discord](https://discord.gg/WHAJuz8sw8) for questions and advice on using SageWorks within your organization.
