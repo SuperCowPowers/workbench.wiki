@@ -49,7 +49,7 @@ This provides details on setting up the `SageWorks-ExecutionRole`. Please contac
 - Make a new role called `SageWorks-ExecutionRole`
 - Attach Policy `AWSGlueServiceRole`
 - Attach Policy `AmazonSageMakerFullAccess`
-- Add Customer Inline Policy `SageWorkArtifactsS3FullAccess` 
+- Add Customer Inline Policy `SageWorksArtifactsS3FullAccess` 
 ```
 {
     "Version": "2012-10-17",
