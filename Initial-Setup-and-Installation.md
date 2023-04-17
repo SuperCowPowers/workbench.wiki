@@ -11,6 +11,9 @@ If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel fr
 
 ## Download/Clone SageWorks Repository and Install SageWorks
 - Clone this repository (https://github.com/SuperCowPowers/sageworks)
+  ```
+  git clone https://github.com/SuperCowPowers/sageworks.git
+  ```
 - Install SageWorks into your Python VirtualENV (Python 3.10 is required)
   ```
   cd sageworks
@@ -22,6 +25,17 @@ If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel fr
   - `mkdir ~/.config/sageworks`
   - `cp sageworks/config/sageworks_config.ini ~/.config/sageworks/.`
 - Edit the configuration file to set the values for your AWS Account
+  ```
+  > vi ~/.config/sageworks/sageworks_config.ini
+  [SAGEWORKS_AWS]
+  S3_BUCKET=s3://<put name of S3 bucket for SageWorks>>
+  SAGEWORKS_ROLE=SageWorks-ExecutionRole
+
+  [SAGEWORKS_REDIS]
+  HOST=localhost
+  PORT=6379
+  PASSWORD=
+  ```
 
 ## Redis
 In the config file above you can specific any Redis DB or just spin up a local one
@@ -29,7 +43,7 @@ In the config file above you can specific any Redis DB or just spin up a local o
 - docker start my_redis
 
 ## AWS Account Setup Check
-After setting up SageWorks config/AWS Account you can run this test/checking script. If the results end with `INFO AWS Account Clamp: AOK!` you're in good shape. If not feel free to contact us on [Discord](https://discord.gg/WHAJuz8sw8) and we'll get it straightened out for you :)
+After setting up SageWorks config/AWS Account you can run this test/checking script. If the results ends with `INFO AWS Account Clamp: AOK!` you're in good shape. If not feel free to contact us on [Discord](https://discord.gg/WHAJuz8sw8) and we'll get it straightened out for you :)
 
 ```
 ❯ cd src/sageworks/aws_service_broker/
