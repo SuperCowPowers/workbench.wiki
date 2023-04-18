@@ -62,9 +62,12 @@ After setting up SageWorks config/AWS Account you can run this test/checking scr
 This provides details on setting up the `SageWorks-ExecutionRole`. Please contact us for support if you have questions/issues, you can also reach us on [Discord](https://discord.gg/WHAJuz8sw8) for questions and advice on using SageWorks within your organization.
 
 - Make a new role called `SageWorks-ExecutionRole`
-- Attach Policy `AWSGlueServiceRole`
-- Attach Policy `AmazonSageMakerFullAccess`
-- Add Customer Inline Policy `SageWorksArtifactsS3FullAccess` 
+- Select the 'AWS Service' as the trusted entity type
+- Under Use Case select 'Lambda' as the choice
+- In Add Permissions
+  - Attach Policy `AWSGlueServiceRole`
+  - Attach Policy `AmazonSageMakerFullAccess`
+  - Add Customer Inline Policy `SageWorksArtifactsS3FullAccess` 
 ```
 {
     "Version": "2012-10-17",
