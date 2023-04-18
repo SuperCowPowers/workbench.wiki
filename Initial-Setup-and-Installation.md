@@ -70,7 +70,8 @@ This provides details on setting up the `SageWorks-ExecutionRole`. Please contac
   - Clear the Search and Lookup the `AmazonSageMakerFullAccess` Policy
      - Select it in the list
   - Now Create a Policy
-  - Goto JSON Editor`SageWorksArtifactsS3FullAccess` 
+  - Hit the JSON Tab to open the Editor
+  - Paste the following policy into Editor and replace the <sagework_s3_bucket> tag with your S3 bucket 
 ```
 {
     "Version": "2012-10-17",
@@ -98,6 +99,9 @@ This provides details on setting up the `SageWorks-ExecutionRole`. Please contac
     ]
 }
 ```
+- Hit the GREEN 'Next Tags' button
+- Hit the BLUE 'Next Review' button
+- For the Policy Name you can use whatever you want but we suggest `SageWorksArtifactsS3FullAccess`
 
 Here's a screenshot example
 <img width="1068" alt="Screenshot 2023-04-17 at 2 10 19 PM" src="https://user-images.githubusercontent.com/4806709/232599313-d6864a7a-3370-483e-a357-73cd6244c9cb.png">
