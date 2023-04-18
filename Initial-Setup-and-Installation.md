@@ -39,7 +39,7 @@ If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel fr
 
 ## Redis
 In the config file above you can specific any Redis DB or just spin up a local one
-- docker run --name my_redis -p 6379:6379 redis
+- docker -d run --name my_redis -p 6379:6379 redis
 - docker start my_redis
 
 ## AWS Account Setup Check
