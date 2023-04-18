@@ -23,7 +23,7 @@ If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel fr
 ## Changing Configuration
 - Copy the SageWorks Configuration file
   - `mkdir -p ~/.config/sageworks`
-  - `cp sageworks/config/sageworks_config.ini ~/.config/sageworks/.`
+  - `cp config/sageworks_config.ini ~/.config/sageworks/.`
 - Edit the configuration file to set the values for your AWS Account
   ```
   > vi ~/.config/sageworks/sageworks_config.ini
