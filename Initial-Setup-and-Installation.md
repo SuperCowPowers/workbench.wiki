@@ -65,9 +65,12 @@ This provides details on setting up the `SageWorks-ExecutionRole`. Please contac
 - Select the 'AWS Service' as the trusted entity type
 - Under Use Case select 'Lambda' as the choice
 - In Add Permissions
-  - Attach Policy `AWSGlueServiceRole`
-  - Attach Policy `AmazonSageMakerFullAccess`
-  - Add Customer Inline Policy `SageWorksArtifactsS3FullAccess` 
+  - Lookup the `AWSGlueServiceRole` Policy
+     - Select it in the list, and goto 'Action' and attach it
+  - Lookup the `AmazonSageMakerFullAccess` Policy
+     - Select it in the list, and goto 'Action' and attach it
+  - Now Create a Policy
+  - Goto JSON Editor`SageWorksArtifactsS3FullAccess` 
 ```
 {
     "Version": "2012-10-17",
