@@ -1,0 +1,6 @@
+- Accept Github Invite
+- Accept AWS SSO Invite
+- Python 3.10 (pyenv or whatever you want)
+- The Python CDK is in sageworks/aws_setup/sageworks_sandbox
+- The account_check scripts in sageworks/aws_setup/aws_account_check_<blah> are going to be useful
+- Ask Brian Wylie how to setup your SSO AWS config stuff
