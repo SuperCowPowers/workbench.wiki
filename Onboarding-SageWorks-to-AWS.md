@@ -26,6 +26,17 @@ We recommend doing 1. as it allows a 'sandbox' environment for SageWorks, allows
 - Add a USER (TBD Instructions here)
 
 ## Onboarding SageWorks to your AWS Account
+- After pulling down the SageWorks Repo
+  ```
+  cd sageworks/aws_setup/sageworks_sandbox
+  cdk bootstrap
+  cdk synth
+  cdk deploy
+  ```
+
+
+
+## Old Instructions
 - Create a S3 bucket for SageWorks
 - Create a 'SageWorks-ExecutionRole' under your AWS Account.
    - See [SageWorks ExecutionRole Details](#sageworks-executionrole-details)
