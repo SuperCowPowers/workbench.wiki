@@ -9,11 +9,23 @@ If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel fr
 2. Deploy SageWorks Stacks into your existing AWS Account
 We recommend doing 1. as it allows a 'sandbox' environment for SageWorks, allows you to track costs, and just basically be a lot more nimble. If you have lots of data, nightly glue jobs, etc already set up then you might choose option 2.
 
-## New Account
+## New Account (with AWS Organizations: easy)
+- If you already have an AWS Account you can activate the AWS Identity Center/Organization functionality.
+- Now go to AWS Organizations page and hit 'Add an AWS Account' button
+- Once the new account is created add a new User (see below)
+
+## New Account (without AWS Organizations: harder)
 - Goto: https://aws.amazon.com/free and hit the big button 'Create a Free Account'
 - Enter email and the account name you'd like (anything is fine)
-   Note: If your email is associated with another AWS Account just add +<blah> to it `bob+sage@gmail.com`
-- You'll get a validation email
+   Note: If your email is associated with another AWS Account just add +<foo> to it `bob+foo@gmail.com`
+- You'll get a validation email and go through the rest of the Account setup procedure
+
+### Add a new User with IAM Identity Center
+- Type Identity in the Search Box
+- Hit Enable Orange Button
+
+
+
 
 ## Onboarding SageWorks to your AWS Account
 - Create a S3 bucket for SageWorks
