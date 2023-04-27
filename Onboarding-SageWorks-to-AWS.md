@@ -22,10 +22,8 @@ We recommend doing 1. as it allows a 'sandbox' environment for SageWorks, allows
 
 ### Add a new User with IAM Identity Center
 - Type Identity in the Search Box
-- Hit Enable Orange Button
-
-
-
+- Hit Enable Orange Button (if you need to)
+- Add a USER (TBD Instructions here)
 
 ## Onboarding SageWorks to your AWS Account
 - Create a S3 bucket for SageWorks
