@@ -15,18 +15,14 @@ We recommend doing 1. as it allows a 'sandbox' environment for SageWorks, allows
 ## New Account (with AWS Organizations: easy)
 - If you already have an AWS Account you can activate the AWS Identity Center/Organization functionality.
 - Now go to AWS Organizations page and hit 'Add an AWS Account' button
-- Once the new account is created add a new User (see below)
+- Add a new User with permissions that allows AWS Stack creation (admin)
 
 ## New Account (without AWS Organizations: a bit harder)
 - Goto: https://aws.amazon.com/free and hit the big button 'Create a Free Account'
 - Enter email and the account name you'd like (anything is fine)
    Note: If your email is associated with another AWS Account just add +<foo> to it `bob+foo@gmail.com`
 - You'll get a validation email and go through the rest of the Account setup procedure
-
-### Add a new User with IAM Identity Center
-- Type Identity in the Search Box
-- Hit Enable Orange Button (if you need to)
-- Add an SSO USER (TBD Instructions here)
+- Add a new User with permissions that allows AWS Stack creation (admin)
 
 ## Onboarding SageWorks to your AWS Account
 - Pulling down the SageWorks Repo
