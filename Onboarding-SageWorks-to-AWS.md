@@ -7,6 +7,7 @@ If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel fr
 ## Two main options when using SageWorks
 1. Spin up a new AWS Account for the SageWorks Stacks
 2. Deploy SageWorks Stacks into your existing AWS Account
+
 We recommend doing 1. as it allows a 'sandbox' environment for SageWorks, allows you to track costs, and just basically be a lot more nimble. If you have lots of data, nightly glue jobs, etc already set up then you might choose option 2.
 
 ## New Account (with AWS Organizations: easy)
