@@ -72,42 +72,17 @@ If you don't have AWS cdk already installed you can do these steps:
   cdk deploy
   ```
 
-
-
-## Old Instructions
-- Create a S3 bucket for SageWorks
-- Create a 'SageWorks-ExecutionRole' under your AWS Account.
-   - See [SageWorks ExecutionRole Details](#sageworks-executionrole-details)
-
-## Download/Clone SageWorks Repository and Install SageWorks
-- Clone this repository (https://github.com/SuperCowPowers/sageworks)
-  ```
-  git clone https://github.com/SuperCowPowers/sageworks.git
-  ```
-- Install SageWorks into your Python Environment (Python 3.10 or newer is required)
-  ```
-  cd sageworks
-  pip install -e .
-  ```
-
-
-
 ## Redis
 In the config file above you can specific any Redis DB or just spin up a local one
 - docker -d run --name my_redis -p 6379:6379 redis
 - docker start my_redis
-
-## AWS Profile
-Before running SageWorks scripts/UI/Python API you'll need to have an AWS Profile setup. If you've already got one you can skip this section.
-
-This needs to be filled in with details 
 
 
 ## AWS Account Setup Check
 After setting up SageWorks config/AWS Account you can run this test/checking script. If the results ends with `INFO AWS Account Clamp: AOK!` you're in good shape. If not feel free to contact us on [Discord](https://discord.gg/WHAJuz8sw8) and we'll get it straightened out for you :)
 
 ```
-❯ cd src/sageworks/aws_service_broker/
+❯ In the sageworks/aws_setup directory (one up from sageworks_sandbox)
 ❯ python aws_account_check.py
 <lot of print outs for various checks>
 2023-04-12 11:17:09 (aws_account_check.py:48) INFO AWS Account Clamp: AOK!
