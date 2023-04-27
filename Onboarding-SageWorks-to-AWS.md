@@ -55,6 +55,7 @@ We recommend doing 1. as it allows a 'sandbox' environment for SageWorks, allows
   ```
 
 ## SageWorks uses AWS Python CDK for Deployments into AWS
+If you don't have AWS cdk already installed you can do these steps:
   ```
   [Mac] brew install node 
   [Linux] sudo apt install npm
