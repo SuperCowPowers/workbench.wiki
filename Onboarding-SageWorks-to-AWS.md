@@ -49,7 +49,6 @@ We recommend doing 1. as it allows a 'sandbox' environment for SageWorks, allows
   ```
   > vi ~/.config/sageworks/sageworks_config.ini
   [SAGEWORKS_AWS]
-  AWS_ACCOUNT_FOR_DEPLOY=FILL_IN_AWS_ACCOUNT
   S3_BUCKET=s3://FILL_IN_S3_BUCKET
   SAGEWORKS_ROLE=SageWorks-ExecutionRole
 
