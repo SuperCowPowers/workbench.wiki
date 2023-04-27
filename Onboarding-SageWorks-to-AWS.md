@@ -4,6 +4,17 @@ Welcome to SageWorks,
 
 If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel free to contact us via [Discord](https://discord.gg/WHAJuz8sw8) or email [sageworks@supercowpowers.com](mailto:sageworks@supercowpowers.com) and the SCP team will provide **free** setup and support for new SageWorks users.
 
+## Two main options when using SageWorks
+1. Spin up a new AWS Account for the SageWorks Stacks
+2. Deploy SageWorks Stacks into your existing AWS Account
+We recommend doing 1. as it allows a 'sandbox' environment for SageWorks, allows you to track costs, and just basically be a lot more nimble. If you have lots of data, nightly glue jobs, etc already set up then you might choose option 2.
+
+## New Account
+- Goto: https://aws.amazon.com/free and hit the big button 'Create a Free Account'
+- Enter email and the account name you'd like (anything is fine)
+   Note: If your email is associated with another AWS Account just add +<blah> to it `bob+sage@gmail.com`
+- You'll get a validation email
+
 ## Onboarding SageWorks to your AWS Account
 - Create a S3 bucket for SageWorks
 - Create a 'SageWorks-ExecutionRole' under your AWS Account.
