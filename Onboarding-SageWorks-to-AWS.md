@@ -1,6 +1,8 @@
 Welcome to SageWorks,
 
-**Note:** This onboarding procedure will be optimized going forward. Right now it's a bit clunky and all users are cautioned that the SageWorks software is currently in ALPHA mode. Please join our [Discord](https://discord.gg/WHAJuz8sw8) for questions and issues.
+**Note:** This onboarding procedure only needs to be done so that SageWorks can interact and deploy into your AWS Account.
+
+**Note2:** We're optimizing this process, right now it's a bit clunky and all users are cautioned that the SageWorks software is currently in ALPHA mode. Please join our [Discord](https://discord.gg/WHAJuz8sw8) for questions and issues.
 
 If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel free to contact us via [Discord](https://discord.gg/WHAJuz8sw8) or email [sageworks@supercowpowers.com](mailto:sageworks@supercowpowers.com) and the SCP team will provide **free** setup and support for new SageWorks users.
 
@@ -15,7 +17,7 @@ We recommend doing 1. as it allows a 'sandbox' environment for SageWorks, allows
 - Now go to AWS Organizations page and hit 'Add an AWS Account' button
 - Once the new account is created add a new User (see below)
 
-## New Account (without AWS Organizations: harder)
+## New Account (without AWS Organizations: a bit harder)
 - Goto: https://aws.amazon.com/free and hit the big button 'Create a Free Account'
 - Enter email and the account name you'd like (anything is fine)
    Note: If your email is associated with another AWS Account just add +<foo> to it `bob+foo@gmail.com`
@@ -24,11 +26,50 @@ We recommend doing 1. as it allows a 'sandbox' environment for SageWorks, allows
 ### Add a new User with IAM Identity Center
 - Type Identity in the Search Box
 - Hit Enable Orange Button (if you need to)
-- Add a USER (TBD Instructions here)
+- Add an SSO USER (TBD Instructions here)
 
 ## Onboarding SageWorks to your AWS Account
-- After pulling down the SageWorks Repo
+- Pulling down the SageWorks Repo
   ```
+  git clone https://github.com/SuperCowPowers/sageworks.git
+  ```
+- Install SageWorks into your Python Environment (Python 3.10 or newer is required)
+  ```
+  cd sageworks
+  pip install -e .
+  ```
+
+## Changing Configuration
+- Copy the SageWorks Configuration file
+  ```
+  mkdir -p ~/.config/sageworks
+  cp config/sageworks_config.ini ~/.config/sageworks/.
+  ```
+- Edit the configuration file to set the values for your AWS Account
+  ```
+  > vi ~/.config/sageworks/sageworks_config.ini
+  [SAGEWORKS_AWS]
+  AWS_ACCOUNT_FOR_DEPLOY=FILL_IN_AWS_ACCOUNT
+  S3_BUCKET=s3://FILL_IN_S3_BUCKET
+  SAGEWORKS_ROLE=SageWorks-ExecutionRole
+
+  [SAGEWORKS_REDIS]
+  HOST=localhost
+  PORT=6379
+  PASSWORD=
+  ```
+
+## SageWorks uses AWS Python CDK for Deployments into AWS
+  ```
+  [Mac] brew install node 
+  [Linux] sudo apt install npm
+  npm install -g aws-cdk
+  ```
+
+## Deploying the SageWorks Sandbox into your AWS Account
+
+  ```
+  <activate your AWS Account that's used for SageWorks deployment, needs permissions to build new STACKS>
   cd sageworks/aws_setup/sageworks_sandbox
   cdk bootstrap
   cdk synth
@@ -53,22 +94,7 @@ We recommend doing 1. as it allows a 'sandbox' environment for SageWorks, allows
   pip install -e .
   ```
 
-## Changing Configuration
-- Copy the SageWorks Configuration file
-  - `mkdir -p ~/.config/sageworks`
-  - `cp config/sageworks_config.ini ~/.config/sageworks/.`
-- Edit the configuration file to set the values for your AWS Account
-  ```
-  > vi ~/.config/sageworks/sageworks_config.ini
-  [SAGEWORKS_AWS]
-  S3_BUCKET=s3://<name of S3 bucket for SageWorks>
-  SAGEWORKS_ROLE=SageWorks-ExecutionRole
 
-  [SAGEWORKS_REDIS]
-  HOST=localhost
-  PORT=6379
-  PASSWORD=
-  ```
 
 ## Redis
 In the config file above you can specific any Redis DB or just spin up a local one
