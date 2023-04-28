@@ -29,12 +29,12 @@ PASSWORD=
 - [Notebook: SageWorks Pipeline](https://nbviewer.jupyter.org/github/SuperCowPowers/sageworks/blob/main/notebooks/ML_Pipeline_with_SageWorks.ipynb) Building an AWS® ML Pipeline from start to finish.
 - [Video: Coding with SageWorks](https://drive.google.com/file/d/1iO7IuQtTYdx4BtQjxv9lI1aVJ2ZcAo43/view?usp=sharing) Informal coding + chatting while building a full ML pipeline.
 
-## Extra Stuff
-SageWorks uses Redis as a temporal cache to minimize AWS Service calls, at part of the initial SageWorks setup your 'AWS Person' probably set up a Redis instance.
+## Redis (Optional)
+SageWorks uses an OPTIONAL Redis database as a temporal cache to minimize AWS Service calls if you have access to a Redis database set that in your ~/.config/sageworks_config.ini. Or you can spin up a local docker image super easy.
 
-## Redis
-In the config file above you can specific any Redis DB or just spin up a local one
-- docker -d run --name my_redis -p 6379:6379 redis
-- docker start my_redis
+```
+docker -d run --name my_redis -p 6379:6379 redis
+docker start my_redis
+```
 
 
