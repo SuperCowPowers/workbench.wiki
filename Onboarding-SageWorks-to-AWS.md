@@ -75,12 +75,6 @@ If you don't have AWS cdk already installed you can do these steps:
   cdk deploy
   ```
 
-## Redis
-In the config file above you can specific any Redis DB or just spin up a local one
-- docker -d run --name my_redis -p 6379:6379 redis
-- docker start my_redis
-
-
 ## AWS Account Setup Check
 After setting up SageWorks config/AWS Account you can run this test/checking script. If the results ends with `INFO AWS Account Clamp: AOK!` you're in good shape. If not feel free to contact us on [Discord](https://discord.gg/WHAJuz8sw8) and we'll get it straightened out for you :)
 
