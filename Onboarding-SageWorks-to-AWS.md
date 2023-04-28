@@ -25,7 +25,7 @@ We recommend doing 1. as it allows a 'sandbox' environment for SageWorks, allows
    
   Note: If you need a 'new' email just add +\<whatever\> to it `bob+whatever@gmail.com`
 - You'll get a validation email and go through the rest of the Account setup procedure
-- Add a new User with permissions that allows AWS Stack creation (admin)
+- Add a new User with permissions that **allows AWS Stack creation**
 
 ## Onboarding SageWorks to your AWS Account
 - Pulling down the SageWorks Repo
