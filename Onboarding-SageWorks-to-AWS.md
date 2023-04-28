@@ -17,7 +17,7 @@ We recommend doing 1. as it allows a 'sandbox' environment for SageWorks, allows
 - Now go to AWS Organizations page and hit 'Add an AWS Account' button
    
   Note: If you need a 'new' email just add +\<whatever\> to it `bob+whatever@gmail.com`
-- Add a new User with permissions that allows AWS Stack creation (admin)
+- Add a new User with permissions that **allows AWS Stack creation**
 
 ## New Account (without AWS Organizations: a bit harder)
 - Goto: https://aws.amazon.com/free and hit the big button 'Create a Free Account'
