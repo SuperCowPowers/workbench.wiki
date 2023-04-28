@@ -1,4 +1,4 @@
-Welcome to SageWorks,
+# Welcome to SageWorks
 
 **Note:** This onboarding procedure only needs to be done so that SageWorks can interact and deploy into your AWS Account.
 
