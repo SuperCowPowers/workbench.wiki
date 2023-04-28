@@ -30,7 +30,7 @@ PASSWORD=
 - [Video: Coding with SageWorks](https://drive.google.com/file/d/1iO7IuQtTYdx4BtQjxv9lI1aVJ2ZcAo43/view?usp=sharing) Informal coding + chatting while building a full ML pipeline.
 
 ## Redis (Optional)
-SageWorks uses an OPTIONAL Redis database as a temporal cache to minimize AWS Service calls if you have access to a Redis database set that in your ~/.config/sageworks_config.ini. Or you can spin up a local docker image super easy.
+SageWorks uses an OPTIONAL Redis database as a temporal cache to minimize AWS Service calls if you have access to a Redis database set that in your `~/.config/sageworks_config.ini`. You can also spin up a local docker image super easy but again this is optional, it will make SageWorks a more responsive in many case but is not required.
 
 ```
 docker -d run --name my_redis -p 6379:6379 redis
