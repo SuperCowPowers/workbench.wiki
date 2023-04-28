@@ -13,7 +13,9 @@ SageWorks is a medium granularity framework that manages and aggregates AWS® Se
 </p>
 
 ### Getting Started with SageWorks
-- [Initial Setup and Installation](Initial-Setup-and-Installation)
+- [SageWorks AWS Onboarding](Onboarding-SageWorks-to-AWS)
+- [Notebook: Start to Finish AWS ML Pipeline](https://nbviewer.org/github/SuperCowPowers/sageworks/blob/main/notebooks/ML_Pipeline_with_SageWorks.ipynb)
+- [Video: Coding with SageWorks](https://drive.google.com/file/d/1iO7IuQtTYdx4BtQjxv9lI1aVJ2ZcAo43/view?usp=sharing)
 
 ### Deeper Dives on the SageWorks Framework:
 - [AWS Service Broker](AWS-Service-Broker)
