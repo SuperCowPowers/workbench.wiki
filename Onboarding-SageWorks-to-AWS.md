@@ -69,7 +69,8 @@ If you don't have AWS cdk already installed you can do these steps:
 
   ```
   <activate your AWS Account that's used for SageWorks deployment, needs permissions to build new STACKS>
-  cd sageworks/aws_setup/sageworks_sandbox
+  cd sageworks/aws_setup/sageworks_cdk
+  pip install -r requirements.txt
   cdk bootstrap
   cdk synth
   cdk deploy
