@@ -50,7 +50,7 @@ If you don't have AWS cdk already installed you can do these steps:
   npm install -g aws-cdk
   ```
 
-## Deploying the SageWorks Sandbox into your AWS Account
+## Deploying the SageWorks Stack into your AWS Account
 
   ```
   <activate your AWS Account that's used for SageWorks deployment, needs permissions to build new STACKS>
@@ -70,6 +70,14 @@ After setting up SageWorks config/AWS Account you can run this test/checking scr
 <lot of print outs for various checks>
 2023-04-12 11:17:09 (aws_account_check.py:48) INFO AWS Account Clamp: AOK!
 ```
+Okay, now the more significant testing. The `aws_account_check_deep` script will set up an entire AWS Modeling Pipeline. This script will take a long time to run and you'll have to run it twice (the script will give instructions).
+```
+❯ python aws_account_check_deep.py
+<lot of print outs for various checks>
+```
+At the end of the `aws_account_check_deep` you will see that it's put in some various testing artifacts into your AWS account. Feel free to delete these.
+<img width="800" alt="Screenshot 2023-04-30 at 12 23 12 PM" src="https://user-images.githubusercontent.com/4806709/235371331-d1317142-ec58-405c-bc13-94599bbe081e.png">
+
 
 ## Congratulations: SageWorks is now deployed to your AWS Account
 If you ran into any issues with this procedure please contact us via [Discord](https://discord.gg/WHAJuz8sw8) or email [sageworks@supercowpowers.com](mailto:sageworks@supercowpowers.com) and the SCP team will provide **free** setup and support for new SageWorks users.
