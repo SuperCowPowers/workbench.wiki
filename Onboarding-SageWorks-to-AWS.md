@@ -48,8 +48,8 @@ We recommend doing 1. as it allows a 'sandbox' environment for SageWorks, allows
   ```
   > vi ~/.config/sageworks/sageworks_config.ini
   [SAGEWORKS_AWS]
-  S3_BUCKET=s3://FILL_IN_S3_BUCKET
-  SAGEWORKS_ROLE=SageWorks-ExecutionRole
+  S3_BUCKET_NAME=FILL_IN_S3_BUCKET
+  SAGEWORKS_ROLE_NAME=SageWorks-ExecutionRole
 
   [SAGEWORKS_REDIS]
   HOST=localhost
