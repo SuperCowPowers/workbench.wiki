@@ -7,25 +7,10 @@
 If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel free to contact us via [Discord](https://discord.gg/WHAJuz8sw8) or email [sageworks@supercowpowers.com](mailto:sageworks@supercowpowers.com) and the SCP team will provide **free** setup and support for new SageWorks users.
 
 ## Two main options when using SageWorks
-1. Spin up a new AWS Account for the SageWorks Stacks
+1. Spin up a new AWS Account for the SageWorks Stacks (see: [Make a New Account](Making-a-New-AWS-Account)
 2. Deploy SageWorks Stacks into your existing AWS Account
 
-We recommend doing 1. as it allows a 'sandbox' environment for SageWorks, allows you to track costs, and just basically be a lot more nimble. If you have lots of data, nightly glue jobs, etc already set up then you might choose option 2.
-
-## New Account (with AWS Organizations: easy)
-- If you already have an AWS Account you can activate the AWS Identity Center/Organization functionality.
-- Now go to AWS Organizations page and hit 'Add an AWS Account' button
-   
-  Note: If you need a 'new' email just add +\<whatever\> to it `bob+whatever@gmail.com`
-- Add a new User with permissions that **allows AWS Stack creation**
-
-## New Account (without AWS Organizations: a bit harder)
-- Goto: https://aws.amazon.com/free and hit the big button 'Create a Free Account'
-- Enter email and the account name you'd like (anything is fine)
-   
-  Note: If you need a 'new' email just add +\<whatever\> to it `bob+whatever@gmail.com`
-- You'll get a validation email and go through the rest of the Account setup procedure
-- Add a new User with permissions that **allows AWS Stack creation**
+Either of these options are totally fine/good. It's really up to you and your organization, please feel free to reach out to the SCP team if you have any questions.
 
 ## Onboarding SageWorks to your AWS Account
 - Pulling down the SageWorks Repo
