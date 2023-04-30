@@ -7,10 +7,10 @@
 If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel free to contact us via [Discord](https://discord.gg/WHAJuz8sw8) or email [sageworks@supercowpowers.com](mailto:sageworks@supercowpowers.com) and the SCP team will provide **free** setup and support for new SageWorks users.
 
 ## Two main options when using SageWorks
-1. Spin up a new AWS Account for the SageWorks Stacks (see: [Make a New Account](Making-a-New-AWS-Account)
+1. Spin up a new AWS Account for the SageWorks Stacks ([Make a New Account](Making-a-New-AWS-Account))
 2. Deploy SageWorks Stacks into your existing AWS Account
 
-Either of these options are totally fine/good. It's really up to you and your organization, please feel free to reach out to the SCP team if you have any questions.
+Either of these options are fully supported. It's really up to you and your organization, please feel free to reach out to the SCP team if you have any questions.
 
 ## Onboarding SageWorks to your AWS Account
 - Pulling down the SageWorks Repo
