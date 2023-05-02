@@ -71,6 +71,8 @@ After setting up SageWorks config/AWS Account you can run this test/checking scr
 <lot of print outs for various checks>
 2023-04-12 11:17:09 (aws_account_check.py:48) INFO AWS Account Clamp: AOK!
 ```
+
+## Building our first ML Pipeline
 Okay, now the more significant testing. We're literally going to build an entire AWS ML Pipeline. The script `build_ml_pipeline.py` uses the SageWorks API to quickly and easily build an AWS Modeling Pipeline.
 - DataLoader(abalone.csv) --> DataSource
 - DataToFeatureSet Transform --> FeatureSet
@@ -80,9 +82,9 @@ Okay, now the more significant testing. We're literally going to build an entire
 This script will take a long time to run and you'll have to run it twice (the script will give instructions).
 ```
 ❯ python build_ml_pipeline.py
-<lot of print outs for various checks>
+<lot of building an ML pipeline outputs>
 ```
-After the script completes you will see that it's put in some various testing artifacts into your AWS account. Feel free to delete these.
+After the script completes you will see that it's built out an AWS ML Pipeline and testing artifacts.
 <img width="800" alt="Screenshot 2023-04-30 at 12 23 12 PM" src="https://user-images.githubusercontent.com/4806709/235371331-d1317142-ec58-405c-bc13-94599bbe081e.png">
 
 
