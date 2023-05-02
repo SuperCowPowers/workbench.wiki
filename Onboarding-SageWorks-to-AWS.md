@@ -76,7 +76,7 @@ Okay, now the more significant testing. We're literally going to build an entire
 - DataToFeatureSet Transform --> FeatureSet
 - FeatureSetToModel Transform --> Model
 - ModelToEndpoint Transform --> Endpoint
-- 
+
 This script will take a long time to run and you'll have to run it twice (the script will give instructions).
 ```
 ❯ python build_ml_pipeline.py
