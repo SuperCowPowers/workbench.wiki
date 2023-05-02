@@ -52,7 +52,7 @@ If you don't have AWS cdk already installed you can do these steps:
 
 ## Deploying the SageWorks Stack into your AWS Account
 
-Note: Activate your AWS Account that's used for SageWorks deployment, needs permissions to build new STACKS. You can do export `AWS_PROFILE=<blah>` or you can use the --profile flag on the cdk commands below.
+**Note:** Activate your AWS Account that's used for SageWorks deployment. You can do `export AWS_PROFILE=<blah>`
 
   ```
   cd sageworks/aws_setup/sageworks_cdk
