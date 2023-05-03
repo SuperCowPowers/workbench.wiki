@@ -1,4 +1,4 @@
-This page gives some details on making an **optional** new AWS Account in case you're a bit new to AWS and need a bit of help.
+This page gives some details on making an **optional** new AWS Account in case you're a bit new to AWS.
 
 ## New Account (with AWS Organizations: easy)
 - If you already have an AWS Account you can activate the AWS Identity Center/Organization functionality.
