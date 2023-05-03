@@ -52,6 +52,8 @@ If you don't have AWS cdk already installed you can do these steps:
   [Linux] sudo apt install npm
   npm install -g aws-cdk (might need to sudo this if on Linux)
   ```
+For more information on Linux installs see [Digital Ocean NodeJS](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04)
+
 
 ## Deploying the SageWorks Stack into your AWS Account
 
