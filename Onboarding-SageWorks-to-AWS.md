@@ -50,7 +50,7 @@ If you don't have AWS cdk already installed you can do these steps:
   ```
   [Mac] brew install node 
   [Linux] sudo apt install npm
-  npm install -g aws-cdk
+  npm install -g aws-cdk (might need to sudo this if on Linux)
   ```
 
 ## Deploying the SageWorks Stack into your AWS Account
