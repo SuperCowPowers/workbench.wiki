@@ -49,7 +49,7 @@ If you're AWS Account already has users and groups set up you can skip this but 
 If you don't have AWS cdk already installed you can do these steps:
   ```
   [Mac] brew install node 
-  [Linux] sudo apt install npm
+  [Linux] sudo apt install nodejs
   npm install -g aws-cdk (might need to sudo this if on Linux)
   ```
 For more information on Linux installs see [Digital Ocean NodeJS](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04)
