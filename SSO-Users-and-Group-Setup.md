@@ -12,8 +12,9 @@ On the first panel you can fill in the users information.
 
 ## Groups
 On the second panel we suggest that you have at LEAST two groups:
-- Admin group (give 
+- Admin group
 - DataScientists group
+
 This allows you to put most of the users into the DataScientists group that has AWS policies based on their job role. AWS uses 'permission sets' and you assign AWS Policies. This approach makes it easy to give a group of users a set of relevant policies for their tasks. 
 
 Our standard setup is to have two permission sets with the following policies:
