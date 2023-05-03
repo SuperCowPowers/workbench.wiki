@@ -12,6 +12,9 @@ If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel fr
 
 Either of these options are fully supported. It's really up to you and your organization, please feel free to reach out to the SCP team if you have any questions.
 
+## Setting up Users and Groups
+If you're AWS Account already has users and groups set up you can skip this but here's our recommendations on setting up [SSO Users and Groups](SSO-Users-and-Group-Setup)
+
 ## Onboarding SageWorks to your AWS Account
 - Pulling down the SageWorks Repo
   ```
