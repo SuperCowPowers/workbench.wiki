@@ -76,6 +76,32 @@ alias bob_sso='export AWS_PROFILE=bob_sso'
 export AWS_PROFILE=bob_sso
 ```
 
+## Testing your new AWS Profile
+Make sure your profile is active/set
+```
+env | grep AWS
+AWS_PROFILE=<bob_sso or whatever>
+```
+Now you can list the S3 buckets in the AWS Account
+```
+aws ls s3
+```
+If you get some message like this...
+
+```The SSO session associated with this profile has expired or is otherwise invalid. To refresh this SSO session run aws sso login with the corresponding profile.```
+
+This is fine/good, a browser will open up and you can refresh your SSO Token.
+
+After that you should get a listing of the S3 buckets without needed to refresh your token.
+
+```
+aws s3 ls
+❯ aws s3 ls
+2023-03-20 20:06:53 aws-athena-query-results-XXXYYY-us-west-2
+2023-03-30 13:22:28 sagemaker-studio-XXXYYY-dbgyvq8ruka
+2023-03-24 22:05:55 sagemaker-us-west-2-XXXYYY
+2023-04-30 13:43:29 scp-sageworks-artifacts
+```
 
  
 ## AWS Resources
