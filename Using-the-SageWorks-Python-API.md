@@ -1,5 +1,11 @@
 After Onboarding SageWorks to your AWS Account [AWS Onboarding](Onboarding-SageWorks-to-AWS) you are now ready to have your Data Science team start doing Science!
 
+## SSO Set up the AWS CLI/Python Usage
+If you haven't already setup your local/laptop with an AWS PROFILE/SSO User then please see our guide
+[AWS SSO Setup](https://github.com/SuperCowPowers/sageworks/wiki/SSO-Users-and-Group-Setup#sso-setup-for-command-linepython-usage).
+
+**Note:** That you only need to do this setup once and then you're ready to go from then on.
+
 ## Python Setup: Virtual Environments
 SageWorks requires Python 3.10 or higher. PyEnv is great but feel free to use any Python Environment (Anaconda, VirtualEnv, PyEnv) that you'd like.
    - [Pyenv](https://github.com/pyenv/pyenv)
