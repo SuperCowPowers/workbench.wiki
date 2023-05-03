@@ -12,10 +12,20 @@ On the first panel you can fill in the users information.
 
 ## Groups
 On the second panel we suggest that you have at LEAST two groups:
-- Admin group
+- Admin group (give 
 - DataScientists group
+This allows you to put most of the users into the DataScientists group that has AWS policies based on their job role. AWS uses 'permission sets' and you assign AWS Policies. This approach makes it easy to give a group of users a set of relevant policies for their tasks. 
 
-This allows you to put most of the users into the DataScientists group that has restricted permissions. In fact we'll often give that group no permissions at all. We simply use that group so that it can 'assume_role' on the SageWorks-ExecutionRole (this gets deployed as part of the SageWorks AWS Stack). This means that the management of what SageWorks can do/see/read/write is completely done through the SageWorks-ExecutionRole.
+Our standard setup is to have two permission sets with the following policies:
+- IAM Identity Center --> Permission sets --> DataScientist 
+   - Add Policy: arn:aws:iam::aws:policy/job-function/DataScientist
+
+- IAM Identity Center --> Permission sets --> AdministratorAccess 
+   - Add Policy: arn:aws:iam::aws:policy/job-function/AdministratorAccess
+
+See: [Permission Sets](https://docs.aws.amazon.com/singlesignon/latest/userguide/permissionsetsconcept.html) for more details and instructions.
+
+Another benefit of creating groups is that you can include that group in 'Trust Policy (assume_role)' for the SageWorks-ExecutionRole (this gets deployed as part of the SageWorks AWS Stack). This means that the management of what SageWorks can do/see/read/write is completely done through the SageWorks-ExecutionRole.
 
 <img width="800" alt="Screenshot 2023-05-03 at 9 31 49 AM" src="https://user-images.githubusercontent.com/4806709/235965818-fa44bb58-6e58-49df-93df-ba582148b3f4.png">
 
