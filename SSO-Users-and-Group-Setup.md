@@ -1,0 +1,86 @@
+AWS SSO (Single Sign-On) is a cloud-based service that allows users to manage access to multiple AWS accounts and business applications using a single set of credentials. It simplifies the authentication process for users and provides centralized management of permissions and access control across various AWS resources. With AWS SSO, users can log in once and access all the applications and accounts they need, streamlining the user experience and increasing productivity. AWS SSO also enables IT administrators to manage access more efficiently by providing a single point of control for managing user access, permissions, and policies, reducing the risk of unauthorized access or security breaches.
+
+## Setting up SSO Users
+* Log in to your AWS account and go to the AWS Identity Center console.
+* Click on the "Users" tab and then click on the "Add user" button.
+
+The 'Add User' setup is fairly straight forward but here are some screen shots:
+
+On the first panel you can fill in the users information.
+
+<img width="800" alt="Screenshot 2023-05-03 at 9 31 30 AM" src="https://user-images.githubusercontent.com/4806709/235965493-eaa5f879-df04-473b-b98d-03d422db7272.png">
+
+## Groups
+On the second panel we suggest that you have at LEAST two groups:
+- Admin group
+- DataScientists group
+
+This allows you to put most of the users into the DataScientists group that has restricted permissions. In fact we'll often give that group no permissions at all. We simply use that group so that it can 'assume_role' on the SageWorks-ExecutionRole (this gets deployed as part of the SageWorks AWS Stack). This means that the management of what SageWorks can do/see/read/write is completely done through the SageWorks-ExecutionRole.
+
+<img width="800" alt="Screenshot 2023-05-03 at 9 31 49 AM" src="https://user-images.githubusercontent.com/4806709/235965818-fa44bb58-6e58-49df-93df-ba582148b3f4.png">
+
+On the third panel just review the details and hit the 'Add User' button at the bottom. The user will get an email giving them instructions on how to log on to their AWS account.
+
+<img width="600" alt="Screenshot 2023-05-03 at 9 32 28 AM" src="https://user-images.githubusercontent.com/4806709/235967585-d772d2f9-13ac-4795-aca3-429fbb1b7311.png">
+
+### AWS Console
+Now when the user logs onto the AWS Console they should see something like this:
+<img width="800" alt="Screenshot 2023-05-03 at 9 21 27 AM" src="https://user-images.githubusercontent.com/4806709/235970829-d1fdf1a8-84a2-46ca-a20e-143664715531.png">
+
+### SSO Setup for Command Line/Python Usage
+For full instructions see [SSO Command Line/Python Configure](https://docs.aws.amazon.com/cli/latest/userguide/sso-configure-profile-token.html). But here's a quick summary
+#### Get some information
+  - Goto you're AWS Identity Center in the AWS Console
+  - On the right side there will be two important pieces of information
+    - Region
+    - Start URL
+#### Install AWS CLI
+- Mac: `brew install awscli`
+- Linus: TBD
+- Windows: TBD
+
+#### Running the SSO Configuration 
+**Note:** You only need to do this once!
+```
+aws configure sso --profile <the name of the new profile> (something like bob_sso)
+SSO session name (Recommended): my-sso
+SSO start URL []: <the Start URL from info above>
+SSO region []: <the Region from info above>
+SSO registration scopes [sso:account:access]:
+```
+
+You will get a browser open/redirect at this point and get a list of available accounts.. something like below, just pick the correct account
+
+```
+There are 2 AWS accounts available to you.
+> SCP_Sandbox, briford+sandbox@supercowpowers.com (XXXX40646YYY)
+  SCP_Main, briford@supercowpowers.com (XXX576391YYY)
+```
+
+Now pick the role that you're going to use
+
+```
+There are 2 roles available to you.
+> DataScientist
+  AdministratorAccess
+```
+
+## Setting up some aliases for bash/zsh
+Edit your favorite ~/.bashrc ~/.zshrc and add these nice aliases/helper
+
+```
+# AWS Aliases
+alias bob_sso='export AWS_PROFILE=bob_sso'
+
+# Default AWS Profile
+export AWS_PROFILE=bob_sso
+```
+
+
+ 
+## AWS Resources
+- [AWS Identity Center](https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html)
+- [Users and Groups](https://docs.aws.amazon.com/singlesignon/latest/userguide/users-groups-provisioning.html)
+- [Permission Sets](https://docs.aws.amazon.com/singlesignon/latest/userguide/permissionsetsconcept.html)
+- [SSO Command Line/Python Configure](https://docs.aws.amazon.com/cli/latest/userguide/sso-configure-profile-token.html)
+
