@@ -45,7 +45,7 @@ Now when the user logs onto the AWS Console they should see something like this:
 ### SSO Setup for Command Line/Python Usage
 For full instructions see [SSO Command Line/Python Configure](https://docs.aws.amazon.com/cli/latest/userguide/sso-configure-profile-token.html). But here's a quick summary
 #### Get some information
-  - Goto you're AWS Identity Center in the AWS Console
+  - Goto your AWS Identity Center in the AWS Console
   - On the right side there will be two important pieces of information
     - Region
     - Start URL
