@@ -10,7 +10,9 @@ If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel fr
 1. Spin up a new AWS Account for the SageWorks Stacks ([Make a New Account](Making-a-New-AWS-Account))
 2. Deploy SageWorks Stacks into your existing AWS Account
 
-Either of these options are fully supported. It's really up to you and your organization, please feel free to reach out to the SCP team if you have any questions.
+Either of these options are fully supported, but we suggest a NEW account as it gives the following benefits:
+- **AWS Data Isolation:** Data Scientists will feel empowered to play in the sandbox without impacting production services.
+- **AWS Cost Accounting:** Monitor and Track all those new ML Pipelines that you created with SageWorks :)
 
 ## Setting up Users and Groups
 If you're AWS Account already has users and groups set up you can skip this but here's our recommendations on setting up [SSO Users and Groups](SSO-Users-and-Group-Setup)
