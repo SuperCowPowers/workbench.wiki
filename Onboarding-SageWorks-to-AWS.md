@@ -1,10 +1,8 @@
 # Welcome to SageWorks
 
-**Note:** This onboarding procedure only needs to be done so that SageWorks can interact and deploy into your AWS Account.
+SageWorks pushes and pull data/services from an AWS Account.
 
-**Note2:** We're optimizing this process, right now it's a bit clunky and all users are cautioned that the SageWorks software is currently in ALPHA mode. Please join our [Discord](https://discord.gg/WHAJuz8sw8) for questions and issues.
-
-If you'd like help with initial set up (AWS Accounts, Roles, etc) please feel free to contact us via [Discord](https://discord.gg/WHAJuz8sw8) or email [sageworks@supercowpowers.com](mailto:sageworks@supercowpowers.com) and the SCP team will provide **free** setup and support for new SageWorks users.
+Please join our [Discord](https://discord.gg/WHAJuz8sw8) for questions and issues, we provide **free** support and setup.
 
 ## Two main options when using SageWorks
 1. Spin up a new AWS Account for the SageWorks Stacks ([Make a New Account](Making-a-New-AWS-Account))
