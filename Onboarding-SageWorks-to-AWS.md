@@ -1,6 +1,6 @@
 # Welcome to SageWorks
 
-SageWorks pushes and pull data/services from an AWS Account.
+SageWorks pushes and pulls metadata from AWS Account Services (S3, Data Catalog, Feature Store, etc)
 
 Please join our [Discord](https://discord.gg/WHAJuz8sw8) for questions and issues, we provide **free** support and setup.
 
