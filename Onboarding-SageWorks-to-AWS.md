@@ -90,6 +90,15 @@ This script will take a long time to run and you'll have to run it twice (the sc
 <lot of building an ML pipeline outputs>
 ```
 After the script completes you will see that it's built out an AWS ML Pipeline and testing artifacts.
+
+## How to Start the SageWorks Dashboard (Locally)
+Note: Right now you must run the dashboard locally, an official AWS Deployment is in the works (see: https://github.com/SuperCowPowers/sageworks/issues/197).
+```
+cd sageworks/application/aws_dashboard
+python aws_dashboard.py
+```
+Note: Open browser to http://localhost:8080
+
 <img width="800" alt="Screenshot 2023-04-30 at 12 23 12 PM" src="https://user-images.githubusercontent.com/4806709/235371331-d1317142-ec58-405c-bc13-94599bbe081e.png">
 
 
