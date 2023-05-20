@@ -84,7 +84,7 @@ Okay, now the more significant testing. We're literally going to build an entire
 - FeatureSetToModel Transform --> Model
 - ModelToEndpoint Transform --> Endpoint
 
-This script will take a long time to run and you'll have to run it twice (the script will give instructions).
+This script will take a LONG TiME to run, most of the time is waiting on AWS to finalize FeatureGroup population.
 ```
 ❯ python build_ml_pipeline.py
 <lot of building an ML pipeline outputs>
