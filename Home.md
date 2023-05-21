@@ -24,14 +24,12 @@ Now that we have a transparent overview of our entire ML system we can drill dow
 <img height="400" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/4bb75fd5-6fa0-4f4c-861c-8a31b291be45.png">
 
 
-
-
 ### Getting Started with SageWorks
 - [SageWorks AWS Onboarding](Onboarding-SageWorks-to-AWS)
 - [Notebook: Start to Finish AWS ML Pipeline](https://nbviewer.org/github/SuperCowPowers/sageworks/blob/main/notebooks/ML_Pipeline_with_SageWorks.ipynb)
 - [Video: Coding with SageWorks](https://drive.google.com/file/d/1iO7IuQtTYdx4BtQjxv9lI1aVJ2ZcAo43/view?usp=sharing)
 
-### Deeper Dives on the SageWorks Framework:
+### Deeper Dives on the SageWorks Framework
 - [AWS Service Broker](AWS-Service-Broker)
 - [Classes and Components](Classes-and-Components)
 - [SageWorks Applications](Applications)
