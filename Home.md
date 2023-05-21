@@ -22,8 +22,8 @@ SageWorks is a medium granularity framework that manages and aggregates AWS® Se
 ### Drill Down Web Interfaces
 Now that we have a transparent overview of our entire ML system we can drill down to investigate details around DataSources, FeatureSet, Models, and Endpoints.
 
-<img height="400" aligh="right" src="https://user-images.githubusercontent.com/4806709/236641581-51777977-bca4-4af3-8bec-fb1758c964b8.png">
-<img height="400" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/4bb75fd5-6fa0-4f4c-861c-8a31b291be45.png">
+<img height="380" aligh="right" src="https://user-images.githubusercontent.com/4806709/236641581-51777977-bca4-4af3-8bec-fb1758c964b8.png">
+<img height="380" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/4bb75fd5-6fa0-4f4c-861c-8a31b291be45.png">
 
 
 ### Getting Started with SageWorks
