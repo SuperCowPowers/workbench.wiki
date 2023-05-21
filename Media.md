@@ -1,6 +1,6 @@
 This page is for storing images/videos that we might include in the Readme or docs/. The media is placed here so that we don't bloat the software repository with large binary files :)
 
-<img width="300" src="https://user-images.githubusercontent.com/4806709/236641571-fc38899a-8b92-4b7c-80a0-cc9d39b92e4a.png">
-<img width="300" src="https://user-images.githubusercontent.com/4806709/236641581-51777977-bca4-4af3-8bec-fb1758c964b8.png">
-<img width="300" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/c4a7f054-e640-407c-9e5c-f9d3ea1bd717">
-<img width="300" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/4bb75fd5-6fa0-4f4c-861c-8a31b291be45">
+<img width="300" alt="Future Scientist" src="https://user-images.githubusercontent.com/4806709/236641571-fc38899a-8b92-4b7c-80a0-cc9d39b92e4a.png">
+<img width="300" alt="Top Dashboard" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/c4a7f054-e640-407c-9e5c-f9d3ea1bd717.png">
+<img width="300" alt="DataSources" src="https://user-images.githubusercontent.com/4806709/236641581-51777977-bca4-4af3-8bec-fb1758c964b8.png">
+<img width="300" alt="Models" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/4bb75fd5-6fa0-4f4c-861c-8a31b291be45">
