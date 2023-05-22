@@ -4,3 +4,5 @@ This page is for storing images/videos that we might include in the Readme or do
 <img width="300" alt="Top Dashboard" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/c4a7f054-e640-407c-9e5c-f9d3ea1bd717.png">
 <img width="300" alt="DataSources" src="https://user-images.githubusercontent.com/4806709/236641581-51777977-bca4-4af3-8bec-fb1758c964b8.png">
 <img width="300" alt="Models" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/4bb75fd5-6fa0-4f4c-861c-8a31b291be45">
+
+![midjournery_future_apps](https://github.com/SuperCowPowers/sageworks/assets/4806709/543cabc2-e635-479c-9d95-49d0ca5bac1b)
