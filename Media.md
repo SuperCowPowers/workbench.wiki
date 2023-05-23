@@ -6,3 +6,5 @@ This page is for storing images/videos that we might include in the Readme or do
 <img width="300" alt="Models" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/4bb75fd5-6fa0-4f4c-861c-8a31b291be45">
 
 <img width="300" alt="Midjourney" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/543cabc2-e635-479c-9d95-49d0ca5bac1b">
+<img width="300" alt="Top Dashboard 2" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/29b0a3cc-d58a-4445-8c00-2432acd13d8a">
+
