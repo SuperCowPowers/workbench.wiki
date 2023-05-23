@@ -33,6 +33,9 @@ If you're AWS Account already has users and groups set up you can skip this but 
   cp config/sageworks_config.ini ~/.config/sageworks/.
   ```
 - Edit the configuration file to set the values for your AWS Account
+  
+**Note:** The bucket name below MUST BE globally unique (we often use `<company_name>-sageworks`)
+
   ```
   > vi ~/.config/sageworks/sageworks_config.ini
   [SAGEWORKS_AWS]
