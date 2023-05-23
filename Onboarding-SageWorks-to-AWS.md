@@ -61,6 +61,7 @@ For more information on Linux installs see [Digital Ocean NodeJS](https://www.di
 ## Deploying the SageWorks Stack into your AWS Account
 
 **Note:** Activate your AWS Account that's used for SageWorks deployment. You can do `export AWS_PROFILE=<blah>`
+
 **Note2:** For this one time install you should use an Admin Account (or an account that had permissions to create/update AWS Stacks)
 
   ```
