@@ -65,6 +65,7 @@ For more information on Linux installs see [Digital Ocean NodeJS](https://www.di
 **Note2:** For this one time install you should use an Admin Account (or an account that had permissions to create/update AWS Stacks)
 
   ```
+  setenv AWS_PROFLE=<aws_admin_account>
   cd sageworks/aws_setup/sageworks_cdk
   pip install -r requirements.txt
   cdk bootstrap
