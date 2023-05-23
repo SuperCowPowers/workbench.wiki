@@ -10,7 +10,7 @@ Please join our [Discord](https://discord.gg/WHAJuz8sw8) for questions and issue
 
 Either of these options are fully supported, but we highly suggest a NEW account as it gives the following benefits:
 - **AWS Data Isolation:** Data Scientists will feel empowered to play in the sandbox without impacting production services.
-- **AWS Cost Accounting:** Monitor and Track all those new ML Pipelines that you created with SageWorks :)
+- **AWS Cost Accounting:** Monitor and Track all those new ML Pipelines that your team creates with SageWorks :)
 
 ## Setting up Users and Groups
 If you're AWS Account already has users and groups set up you can skip this but here's our recommendations on setting up [SSO Users and Groups](SSO-Users-and-Group-Setup)
