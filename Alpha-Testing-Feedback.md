@@ -2,9 +2,9 @@ The page captures feedback from our Alpha Users. We are extremely thankful for t
 
 ## SageWorks Dashboard: DataSources SubPage
 
-<img width="912" alt="Screenshot 2023-05-25 at 11 12 40 AM" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/05b25c20-622e-46c8-923e-64380d3473ec">
+<img width="700" alt="Screenshot 2023-05-25 at 11 12 40 AM" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/05b25c20-622e-46c8-923e-64380d3473ec">
 
-<img width="184" alt="Screenshot 2023-05-25 at 10 55 58 AM" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/22a4de94-edac-4624-8a15-5c00b84dd559">
+<img width="100" alt="Screenshot 2023-05-25 at 10 55 58 AM" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/22a4de94-edac-4624-8a15-5c00b84dd559">
 
 ### General Review
 The general takeaway was that the customer liked the overview/drill down nature of the web interface. They liked the violin plots of the numeric fields and the break out of unique values for the string/categorical fields. Also showing the numerical fields that had NO variance (like DNS version) was helpful because then we'd exclude those columns when making the SageWorks FeatureSet.
