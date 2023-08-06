@@ -1,3 +1,5 @@
+TLDR: SageWorks does a LOT of column queries for it's Exploratory Data Analysis (EDA) and computing column statistics. So in all of our use case Parquet performed better (faster and less bytes scanned by Athena). The classes that write DataSource provide support for BOTH. Simply use the `output_format` parameter if you'd like to specific ORC instead of Parquet.
+
 Parquet and ORC (Optimized Row Columnar) are both popular columnar storage formats, but they handle data and optimize queries in slightly different ways.
 
 Apache Parquet is a columnar storage file format that is optimized for use with Apache Arrow. It's designed to bring efficient columnar storage of data compared to row-based files like CSV. When querying, Parquet is able to read only the columns that are needed for the query, which greatly optimizes the reading process and minimizes the amount of data scanned.
