@@ -1,4 +1,4 @@
-SageWorks will compute correlations on numeric data (including binary (0,1) data). The toolkit will utilize the Pearson's correlation calculation on the numeric fields and for binary data it gives you equivalent of the Phi coefficient ( https://en.wikipedia.org/wiki/Phi_coefficient). The awesome thing here is that R, Pandas, and SQL engines already have this as their default correlation. You can either split out the binary fields separately or just pile them in and compute it all at once :)
+SageWorks will compute correlations on numeric data, including binary (0,1) data. The toolkit will utilize the Pearson's correlation calculation on the numeric fields and for binary data this calculation gives you equivalent of the Phi coefficient ( https://en.wikipedia.org/wiki/Phi_coefficient). 
 
 If we have binary data that quite similar:
 ```
