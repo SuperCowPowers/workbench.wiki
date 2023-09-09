@@ -9,4 +9,5 @@ This page is for storing images/videos that we might include in the Readme or do
 <img width="300" alt="Top Dashboard 2" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/29b0a3cc-d58a-4445-8c00-2432acd13d8a">
 
 <img width="300" alt="FeatureSet Subpage" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/fa77b546-ee81-480e-8c05-9513a964dcd9">
-![image](https://github.com/SuperCowPowers/sageworks/assets/4806709/b3c0ecb6-72bb-410a-a691-74f94fb6550b)
+<img width="300" alt="Screenshot 2023-08-29 at 10 13 02 AM" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/c84ffdd4-7a66-4412-af95-5899fdcd3b0f">
+
