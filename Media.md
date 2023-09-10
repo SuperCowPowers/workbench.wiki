@@ -10,4 +10,5 @@ This page is for storing images/videos that we might include in the Readme or do
 <img width="300" alt="FeatureSet Subpage" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/fa77b546-ee81-480e-8c05-9513a964dcd9">
 <img width="300" alt="DataSource_EDA" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/a5b063f7-a291-4dba-a766-b2e906920066">
 
+<img width="300" alt="AQSol_EDA" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/09307025-c98f-4536-9f20-d055a80212b6">
 
