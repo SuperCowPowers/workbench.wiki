@@ -11,3 +11,6 @@ This page is for storing images/videos that we might include in the Readme or do
 <img width="300" alt="DataSource_EDA" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/a5b063f7-a291-4dba-a766-b2e906920066">
 
 <img width="300" alt="AQSol_EDA" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/df2f1b90-9e6f-4dbb-9490-ad75545e630f">
+
+<img width="300" alt="aqsol_eda_crop" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/130f986c-8984-4e1e-926a-174b270279d7">
+
