@@ -23,6 +23,58 @@ Note: You may want to put this ENV var in your ~/.bashrc or ~/.zshrc or Windows 
 export SAGEWORKS_BUCKET=mycompany-sageworks-bucket (or whatever this bucket is called)
 ```
 
+## Testing out the AWS Connection
+- Make sure your AWS_PROFILE is set correctly
+- Renew your SSO Token
+- Try it out
+```
+$ ipython
+In [1]: from sageworks.views.artifacts_text_view import ArtifactsTextView
+In [2]: ArtifactsTextView().summary()
+
+===============================================================================================================
+GLUE_JOBS
+===============================================================================================================
+          Name GlueVersion  Workers WorkerType         Modified          LastRun    Status
+NSM_Log_Loader         4.0        4       G.1X 2023-08-14 17:09 2023-09-02 02:48 SUCCEEDED
+dns_load_heavy         4.0        4       G.1X 2023-06-06 16:10 2023-06-06 16:10 SUCCEEDED
+
+===============================================================================================================
+DATA_SOURCES
+===============================================================================================================
+             Name Ver Size(MB)         Modified  Num Columns  DataLake           Tags                                          Input
+     abalone_data  25     0.07 2023-09-22 22:40            9     False abalone:public /Users/briford/work/sageworks/data/abalone.csv
+abalone_data_copy  20     0.07 2023-09-24 01:54            9     False abalone:public                                   abalone_data
+        test_data  10     0.01 2023-09-22 23:34           10     False     test:small                                      DataFrame
+
+===============================================================================================================
+FEATURE_SETS
+===============================================================================================================
+      Feature Group Size(MB)             Catalog DB                   Athena Table Online          Created           Tags        Input
+   test_feature_set     0.47 sagemaker_featurestore    test_feature_set_1695520074   True 2023-09-24 01:47     test:small    test_data
+abalone_feature_set     0.59 sagemaker_featurestore abalone_feature_set_1695423652   True 2023-09-22 23:00 abalone:public abalone_data
+
+===============================================================================================================
+MODELS
+===============================================================================================================
+       Model Group  Ver    Status              Description          Created               Tags               Input
+abalone-regression    1 Completed Abalone Regression Model 2023-09-22 23:15 abalone:regression abalone_feature_set
+
+===============================================================================================================
+ENDPOINTS
+===============================================================================================================
+                  Name    Status          Created DataCapture Sampling(%)               Tags              Input
+abalone-regression-end InService 2023-09-22 23:15       False           - abalone:regression abalone-regression
+```
+
+
+### Errors
+If you get an error like this it means that your AWS_PROFILE needs to be set or your need to renew your SSO Token
+```
+RuntimeError: AWS Identity Check Failure: Check AWS_PROFILE and/or Renew SSO Token...
+```
+
+
 ## Using SageWorks Tutorials
 - [Notebook: SageWorks Pipeline](https://nbviewer.jupyter.org/github/SuperCowPowers/sageworks/blob/main/notebooks/ML_Pipeline_with_SageWorks.ipynb) Building an AWS® ML Pipeline from start to finish.
 - [Video: Coding with SageWorks](https://drive.google.com/file/d/1iO7IuQtTYdx4BtQjxv9lI1aVJ2ZcAo43/view?usp=sharing) Informal coding + chatting while building a full ML pipeline.
@@ -36,7 +88,7 @@ export REDIS_HOST=<your redis host>
 You can also spin up a local docker image super easy but again this is optional, it will make SageWorks more responsive but is not required.
 
 ```
-docker run --name my-redis -d redis
+docker run --name my-redis -p 6379:6379 -d redis
 ```
 
 
