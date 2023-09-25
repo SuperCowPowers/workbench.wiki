@@ -17,18 +17,10 @@ SageWorks requires Python 3.10 or higher. PyEnv is great but feel free to use an
 pip install sageworks
 ```
 
-## Edit SageWorks Config
-Note: If you do not have this config file, just create a new one and make sure it matches your SageWorks/AWS account setup.
+## Set the SageWorks Artifacts Bucket ENV Var
+Note: You may want to put this ENV var in your ~/.bashrc or ~/.zshrc or Windows Environments
 ```
-> vi ~/.config/sageworks/sageworks_config.ini
-[SAGEWORKS_AWS]
-S3_BUCKET=s3://FILL_IN_S3_BUCKET
-SAGEWORKS_ROLE=SageWorks-ExecutionRole
-
-[SAGEWORKS_REDIS]
-HOST=FILL_IN_REDIS_HOST
-PORT=6379
-PASSWORD=
+export SAGEWORKS_BUCKET=mycompany-sageworks-bucket (or whatever this bucket is called)
 ```
 
 ## Using SageWorks Tutorials
@@ -36,11 +28,15 @@ PASSWORD=
 - [Video: Coding with SageWorks](https://drive.google.com/file/d/1iO7IuQtTYdx4BtQjxv9lI1aVJ2ZcAo43/view?usp=sharing) Informal coding + chatting while building a full ML pipeline.
 
 ## Redis (Optional)
-SageWorks uses an OPTIONAL Redis database as a temporal cache to minimize AWS Service calls if you have access to a Redis database set that in your `~/.config/sageworks_config.ini`. You can also spin up a local docker image super easy but again this is optional, it will make SageWorks more responsive in many case but is not required.
+SageWorks uses an OPTIONAL Redis database as a temporal cache to minimize AWS Service calls if you have access to a Redis database set that ENV Var
+```
+export REDIS_HOST=<your redis host>
+```
+
+You can also spin up a local docker image super easy but again this is optional, it will make SageWorks more responsive in many case but is not required.
 
 ```
-docker -d run --name my_redis -p 6379:6379 redis
-docker start my_redis
+docker run --name my-redis -d redis
 ```
 
 
