@@ -1,7 +1,7 @@
 After Onboarding SageWorks to your AWS Account [AWS Onboarding](Onboarding-SageWorks-to-AWS) you are now ready to have your Data Science team start doing Science!
 
 ## SSO Set up the AWS CLI/Python Usage
-If you haven't already setup your local/laptop with an AWS PROFILE/SSO User then please see our guide
+Note: There's no special setup for SageWorks. If you already have this setup/working, you can skip. If you haven't already setup your local/laptop with an AWS PROFILE/SSO User then please see our guide
 [AWS SSO Setup](https://github.com/SuperCowPowers/sageworks/wiki/SSO-Users-and-Group-Setup#sso-setup-for-command-linepython-usage).
 
 **Note:** That you only need to do this setup once and then you're ready to go from then on.
@@ -33,7 +33,7 @@ SageWorks uses an OPTIONAL Redis database as a temporal cache to minimize AWS Se
 export REDIS_HOST=<your redis host>
 ```
 
-You can also spin up a local docker image super easy but again this is optional, it will make SageWorks more responsive in many case but is not required.
+You can also spin up a local docker image super easy but again this is optional, it will make SageWorks more responsive but is not required.
 
 ```
 docker run --name my-redis -d redis
