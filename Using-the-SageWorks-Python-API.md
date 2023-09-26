@@ -23,6 +23,15 @@ Note: You may want to put this ENV var in your ~/.bashrc or ~/.zshrc or Windows 
 export SAGEWORKS_BUCKET=mycompany-sageworks-bucket (or whatever this bucket is called)
 ```
 
+### Windows PowerShell Instructions (for Anaconda Installs)
+For window put this in any folder and add it to your system path.
+```
+$env:AWS_PROFILE = "my-aws-profile"
+$env:SAGEWORKS_BUCKET = "mycompany-sageworks-bucket"
+aws sso login --profile my-aws-profile
+```
+
+
 ## Testing out the AWS Connection
 - Make sure your AWS_PROFILE is set correctly
 - Renew your SSO Token
