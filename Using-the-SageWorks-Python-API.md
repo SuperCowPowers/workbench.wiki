@@ -79,7 +79,7 @@ You can obviously run any of the SageWorks API in a Jupyter Notebook, so feel fr
 
 ```
 import os
-os.environ['SAGEWORKS_BUCKE'] = 'mycompany-sageworks-bucket'
+os.environ['SAGEWORKS_BUCKET'] = 'mycompany-sageworks-bucket'
 ```
 
 ## Using SageWorks Tutorials
