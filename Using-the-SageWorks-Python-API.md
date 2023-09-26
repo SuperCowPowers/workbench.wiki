@@ -74,6 +74,13 @@ If you get an error like this it means that your AWS_PROFILE needs to be set or 
 RuntimeError: AWS Identity Check Failure: Check AWS_PROFILE and/or Renew SSO Token...
 ```
 
+## Jupyter Notebooks
+You can obviously run any of the SageWorks API in a Jupyter Notebook, so feel free to look at the Tutorials below. Also if you want to set an ENV var in a notebook you can just do
+
+```
+import os
+os.environ['SAGEWORKS_BUCKE'] = 'mycompany-sageworks-bucket'
+```
 
 ## Using SageWorks Tutorials
 - [Notebook: SageWorks Pipeline](https://nbviewer.jupyter.org/github/SuperCowPowers/sageworks/blob/main/notebooks/ML_Pipeline_with_SageWorks.ipynb) Building an AWS® ML Pipeline from start to finish.
