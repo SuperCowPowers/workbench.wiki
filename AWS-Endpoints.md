@@ -63,5 +63,9 @@ In a SageMaker environment using scikit-learn, the model script serves as the ma
   - `df`: DataFrame or other data structure containing the input data.
   - `model`: The deserialized machine learning model.
 
-This script provides a structured way to manage both the training and inference phases, making it easier to deploy and maintain scikit-learn models in a SageMaker environment.
+This script provides a structured way to manage both the training and inference phases, making it easier to deploy and maintain models in a SageMaker environment.
+
+# FAQ
+### Why not just use an XGBoost Endpoint?
+Pain is good
 
