@@ -22,7 +22,7 @@ This is the underlying machine learning model that performs the actual inference
 
 # SageMaker Model Script
 
-**Note:** The important context here is that we're using the scikit-learn **framework** for our model/endpoint and we're calling XGBoost models internally. So this is really the best of both worlds. See XGBoost Framework section below.
+**Note:** The important context here is that we're using the scikit-learn **framework** for our model script/endpoint. The scikit-learn model scripts are using XGBoost models internally. So gives us the best of both worlds. See XGBoost Framework section below.
 
 In a SageMaker environment using the scikit-learn **framework** (calling XGBoost model), the model script serves as the main entry point for both training and inference tasks. It has distinct responsibilities and implements specific methods that SageMaker calls during the lifecycle of the model. Below is an overview of these responsibilities and methods:
 
