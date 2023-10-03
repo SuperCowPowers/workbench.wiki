@@ -67,8 +67,8 @@ In a SageMaker environment using the scikit-learn **framework** (calling XGBoost
 
 This script provides a structured way to manage both the training and inference phases, making it easier to deploy and maintain models in a SageMaker environment.
 
-# FAQ
-## Why not just use the XGBoost Framework for Model/Endpoint?
+
+# Why not just use the XGBoost Framework for Model/Endpoint?
 
 **Short Answer:** If you like pain, this is a good option
 
@@ -85,36 +85,29 @@ XGBoost supports only 'bytes', making a endpoint request where you properly form
 - You cannot send a 'superset' of columns. Sending a superset of columns can be handy, like sending ids/descriptions/meta. When you get the predictions back they are now included into the output/dataframe. So you can show both the meta data and the predictions.
 
 #### No Extensibility or Custom Logic
-When you write a script for XGBoost **framework** models you basically just have top level code that, trains and saves the model. You don't really have flexible ways to handle input/output and additional logic.
+When you write a script for XGBoost **framework** models you basically just have top level code that loads data, trains the model, and saves the model. You don't really have flexible ways to handle input/output and additional logic.
 
 # Serverless vs Real-Time Endpoints in AWS SageMaker
-
 AWS SageMaker offers two types of endpoints for deploying machine learning models—Serverless and Real-time. Each has its unique advantages and disadvantages, here's a quick run down of pros and cons of serverless versus realtime endpoints:
 
 ## Serverless Endpoints
-
 ### Pros
-
 - **Zero Maintenance**: No need to worry about underlying infrastructure or scaling.
 - **Cost-Efficiency**: Only pay for the time your function is executing.
 - **Simpler Configuration**: Easier to set up compared to real-time endpoints.
 
 ### Cons
-
 - **Cold Starts**: Initial latency can be higher due to the serverless architecture.
 - **Limited Resources**: Restrictions on CPU and memory.
 - **Timeout Limits**: Typically a maximum execution timeout, which may not be suitable for very long-running predictions.
 
 ## Real-Time Endpoints
-
 ### Pros
-
 - **Low Latency**: Real-time endpoints are optimized for low-latency predictions.
 - **Resource Customization**: More control over the type and amount of resources allocated.
 - **Advanced Configurations**: Allows for A/B testing, multi-model endpoints, etc.
 
 ### Cons
-
 - **Complex Management**: Requires more configuration and manual scaling.
 - **Cost**: You're paying for the reserved instance regardless of utilization.
 - **Maintenance Overhead**: May require manual interventions for scaling, updates, etc.
