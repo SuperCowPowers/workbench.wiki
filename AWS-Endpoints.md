@@ -76,22 +76,15 @@ This script provides a structured way to manage both the training and inference 
 
 When deploying machine learning models in SageMaker, using a scikit-learn framework that internally calls XGBoost models can offer more flexibility compared to deploying with an XGBoost framework endpoint. Below are key limitations of using an XGBoost framework endpoint:
 
-#### Input Serialization
+#### Input/Output Serialization
+XGBoost supports only 'bytes', making a endpoint request where you properly format the HTTP request as 'bytes' is often more complicated and error prone then when the endpoint supports a CSV/JSON serializers. Same for managing the outputs, getting the 'bytes' processed by the receiver of the predictions can be slightly more complicated.
 
-- **Limited Formats**: XGBoost typically supports only 'bytes', making it less versatile for different types of input data.
+#### Exact Column Match
+- The target column is the **first** column.
+- Features must be in the exact same order as during training
+- You cannot send a 'superset' of columns. Sending a superset of columns can be handy, like sending ids/descriptions/meta. When you get the predictions back they are now included into the output/dataframe. So you can show both the meta data and the predictions.
 
-#### Column Order Sensitivity
-
-- **Rigid Ordering**: Features must be in the exact same order as during training, limiting dynamic or varied input handling.
-
-#### Handling of Target Column
-
-- **Fixed Position**: Often requires the target to be the first column, causing less adaptability for varied data structures.
-
-#### Extensibility and Custom Logic
-
-- **Limited Customization**: Harder to add pre-processing and post-processing steps directly within the XGBoost model script.
-
-By wrapping XGBoost models within a scikit-learn framework, you can overcome these limitations while still leveraging the performance benefits of XGBoost.
+#### No Extensibility or Custom Logic
+When you write a script for XGBoost **framework** models you basically just have top level code that, trains and saves the model. You don't really have flexible ways to handle input/output and additional logic.
 
 
