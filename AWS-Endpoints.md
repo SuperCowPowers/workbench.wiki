@@ -1,0 +1,67 @@
+# AWS SageMaker Real-Time Endpoint Architecture
+
+When deploying a machine learning model using AWS SageMaker, it's important to understand the architectural components involved. This will provide a more in-depth understanding of what happens under the hood when you make an inference request. Below is a breakdown of the different layers typically found in an AWS SageMaker real-time endpoint.
+
+## Components of a SageMaker Endpoint
+
+### Web Server
+
+AWS provides a customized lightweight web server that gets deployed to the instance running your model/endpoint. It's pre-configured by AWS to accept and forward HTTP requests to the RESTful API layer. While you don't directly manage this web server, it plays a crucial role in the process. 
+
+### RESTful API
+
+The RESTful API is ready to handle requests forwarded from the web server. This layer handles any custom logic, as well as pre-processing and post-processing steps, before invoking the actual machine learning model.
+
+### Model Script
+
+This layer contains your machine learning model code, which is invoked by the RESTful API. This code could involves additional logic and transformation before and after the model does its prediction/inference. See the Model Script subsection below
+
+### Model
+
+This is the underlying machine learning model that performs the actual inference. It could be in a variety of model like XGBoost, TensorFlow, PyTorch, etc., and is responsible for taking in the processed input to return an inference or prediction.
+
+# SageMaker Model Script
+
+In a SageMaker environment using scikit-learn, the model script serves as the main entry point for both training and inference tasks. It has distinct responsibilities and implements specific methods that SageMaker calls during the lifecycle of the model. Below is an overview of these responsibilities and methods:
+
+## Responsibilities
+
+#### `__main__` Block
+
+- **Data Retrieval**: Pull in training data from S3.
+- **Data Preparation**: Split data into training and validation sets.
+- **Model Creation**: Initialize the scikit-learn model.
+- **Model Training**: Train the model on the prepared data.
+- **Model Saving**: Save the trained model using joblib to a specified directory, typically accessible by SageMaker.
+
+## Required Methods
+
+#### `model_fn(model_dir)`
+
+- **Purpose**: Deserializes and returns the fitted model.
+- **Arguments**: 
+  - `model_dir`: The directory where model files are stored.
+  
+#### `input_fn(input_data, content_type)`
+
+- **Purpose**: Preprocesses incoming inference requests.
+- **Arguments**: 
+  - `input_data`: The payload for the inference request.
+  - `content_type`: MIME type of the incoming payload.
+
+#### `output_fn(output_df, accept_type)`
+
+- **Purpose**: Post-processes the inference output.
+- **Arguments**: 
+  - `output_df`: DataFrame or other structure containing the inference results.
+  - `accept_type`: The expected MIME type for the response payload.
+
+#### `predict_fn(df, model)`
+
+- **Purpose**: Makes predictions using the deserialized model.
+- **Arguments**: 
+  - `df`: DataFrame or other data structure containing the input data.
+  - `model`: The deserialized machine learning model.
+
+This script provides a structured way to manage both the training and inference phases, making it easier to deploy and maintain scikit-learn models in a SageMaker environment.
+
