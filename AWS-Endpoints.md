@@ -68,7 +68,7 @@ In a SageMaker environment using the scikit-learn **framework** (calling XGBoost
 This script provides a structured way to manage both the training and inference phases, making it easier to deploy and maintain models in a SageMaker environment.
 
 # FAQ
-## Why not just use an XGBoost Framework for Model/Endpoint?
+## Why not just use the XGBoost Framework for Model/Endpoint?
 
 **Short Answer:** If you like pain, this is a good option
 
