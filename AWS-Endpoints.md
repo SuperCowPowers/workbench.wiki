@@ -80,8 +80,8 @@ When deploying machine learning models in SageMaker, using a scikit-learn framew
 XGBoost supports only 'bytes', making a endpoint request where you properly format the HTTP request as 'bytes' is often more complicated and error prone then when the endpoint supports a CSV/JSON serializers. Same for managing the outputs, getting the 'bytes' processed by the receiver of the predictions can be slightly more complicated.
 
 #### Exact Column Match
-- The target column is the **first** column.
-- Features must be in the exact same order as during training
+- The target column **must** be the first column.
+- Features must be in the exact same order as they were during training.
 - You cannot send a 'superset' of columns. Sending a superset of columns can be handy, like sending ids/descriptions/meta. When you get the predictions back they are now included into the output/dataframe. So you can show both the meta data and the predictions.
 
 #### No Extensibility or Custom Logic
