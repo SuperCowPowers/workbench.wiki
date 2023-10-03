@@ -1,4 +1,4 @@
-# AWS SageMaker Real-Time Endpoint Architecture
+# AWS SageMaker Endpoints
 
 When deploying a machine learning model using AWS SageMaker, it's important to understand the architectural components involved. This will provide a more in-depth understanding of what happens under the hood when you make an inference request. Below is a breakdown of the different layers typically found in an AWS SageMaker real-time endpoint.
 
@@ -87,4 +87,37 @@ XGBoost supports only 'bytes', making a endpoint request where you properly form
 #### No Extensibility or Custom Logic
 When you write a script for XGBoost **framework** models you basically just have top level code that, trains and saves the model. You don't really have flexible ways to handle input/output and additional logic.
 
+# Serverless vs Real-Time Endpoints in AWS SageMaker
+
+AWS SageMaker offers two types of endpoints for deploying machine learning models—Serverless and Real-time. Each has its unique advantages and disadvantages, here's a quick run down of pros and cons of serverless versus realtime endpoints:
+
+## Serverless Endpoints
+
+### Pros
+
+- **Zero Maintenance**: No need to worry about underlying infrastructure or scaling.
+- **Cost-Efficiency**: Only pay for the time your function is executing.
+- **Simpler Configuration**: Easier to set up compared to real-time endpoints.
+
+### Cons
+
+- **Cold Starts**: Initial latency can be higher due to the serverless architecture.
+- **Limited Resources**: Restrictions on CPU and memory.
+- **Timeout Limits**: Typically a maximum execution timeout, which may not be suitable for very long-running predictions.
+
+## Real-Time Endpoints
+
+### Pros
+
+- **Low Latency**: Real-time endpoints are optimized for low-latency predictions.
+- **Resource Customization**: More control over the type and amount of resources allocated.
+- **Advanced Configurations**: Allows for A/B testing, multi-model endpoints, etc.
+
+### Cons
+
+- **Complex Management**: Requires more configuration and manual scaling.
+- **Cost**: You're paying for the reserved instance regardless of utilization.
+- **Maintenance Overhead**: May require manual interventions for scaling, updates, etc.
+
+Selecting between Serverless and Real-Time depends on the specific needs of your project. For quick, low-maintenance deployments, Serverless may be ideal. For resource-intensive or latency-sensitive applications, Real-Time could be more appropriate.
 
