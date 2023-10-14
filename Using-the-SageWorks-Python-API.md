@@ -76,6 +76,12 @@ ENDPOINTS
 abalone-regression-end InService 2023-09-22 23:15       False           - abalone:regression abalone-regression
 ```
 
+### Reduce logging verbosity
+SageWorks is currently quite verbose in it's logging, so if you want to make it a bit more quiet you can reduce the logging with this bit of code:
+```
+import logging
+logging.getLogger("sageworks").setLevel(logging.WARNING)
+```
 
 ### Errors
 If you get an error like this it means that your AWS_PROFILE needs to be set or your need to renew your SSO Token
