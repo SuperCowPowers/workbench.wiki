@@ -6,10 +6,12 @@ The traditional 80%/20% split is great for quick model construction but it's nic
 
 
 ### Train on 100%
-Just set the `train_all_data` argument to True
+Just set the `train_all_data` argument to True when calling `transform`
 ```
 features_to_model = FeaturesToModel("abalone_feature_set", "abalone-regression",
-                                     model_type=ModelType.REGRESSOR, train_all_data=True)
+                                     model_type=ModelType.REGRESSOR)
+features_to_model.set_output_tags(["abalone", "regression"])
+features_to_model.transform(target_column="class_number_of_rings", description="Abalone Regression Model", train_all_data=True)
 ```
 
 ### Hold Out Set
@@ -17,11 +19,11 @@ This gives you fine-grained controls over exactly which rows are NOT used for tr
 ```
 # If you have a integer column you can specify the column name and a list of numbers
 fs = FeatureSet("abalone_feature_set")
-fs.create_training_view("id", [1, 5, 18, 26, ...])
+fs.create_training_view("id", hold_out_ids=[1, 5, 18, 26, ...])
 
 # If you have a string column you can specify the column name and a list of strings
 fs = FeatureSet("test_feature_set")
-fs.create_training_view("name", ["Bob", "Sue", "Tim", ...])
+fs.create_training_view("name", hold_out_ids=["Bob", "Sue", "Tim", ...])
 ```
 This will create a 'training_view' for the feature set, which will automatically be used when creating a model
 ```
