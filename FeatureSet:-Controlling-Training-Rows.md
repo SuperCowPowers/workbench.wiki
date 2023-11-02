@@ -18,11 +18,11 @@ features_to_model.transform(target_column="class_number_of_rings",
 ### Hold Out Set
 This gives you fine-grained controls over exactly which rows are NOT used for training (all other rows will be trained on)
 ```
-# If you have a integer column you can specify the column name and a list of numbers
+# Specify the column name and a list of items to 'Hold Out'
 fs = FeatureSet("abalone_feature_set")
 fs.create_training_view("id", hold_out_ids=[1, 5, 18, 26, ...])
 
-# If you have a string column you can specify the column name and a list of strings
+# Another example
 fs = FeatureSet("test_feature_set")
 fs.create_training_view("name", hold_out_ids=["Bob", "Sue", "Tim", ...])
 ```
