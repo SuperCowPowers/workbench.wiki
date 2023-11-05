@@ -7,7 +7,8 @@ To allow AWS SSO users to assume an IAM role, the role must trust the AWS SSO se
 
 ### Creating a Broad Trust Policy for the SageWorks-ExecutionRole
 This is a **Broad** Trust Policy will allow all users of your AWS Account the ability to assume the SageWorksExecutionRole. 
-Note: If you have SSO users they will need to have their 'permission set' allow them to assume the SageWorksExecutionRole, see below for more details.
+
+**Note:** If you have SSO users they will need to have their 'permission set' allow them to assume the SageWorksExecutionRole, see below for more details.
 ```json
 {
     "Version": "2012-10-17",
@@ -23,7 +24,9 @@ Note: If you have SSO users they will need to have their 'permission set' allow 
 }
 ```
 ### Creating a SSO Group specific Trust Policy for the SageWorks-ExecutionRole
-This will set up a group specific Policy for SSO Users. Note: The group will have to have a 'permission set' that allow them to assume the SageWorksExecutionRole, see below for more details.
+This will set up a group specific Policy for SSO Users.
+
+**Note:** The group will have to have a 'permission set' that allow them to assume the SageWorksExecutionRole, see below for more details.
 
 Obviously replace and **\<AWS-ACCOUNT-I\D>** and **\<GROUP-NAME\>** with your AWS specific account and SSO group name.
 ```json
