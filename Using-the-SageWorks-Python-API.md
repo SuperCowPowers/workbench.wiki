@@ -21,6 +21,8 @@ pip install sageworks
 Note: You may want to put this ENV var in your ~/.bashrc or ~/.zshrc or Windows Environments
 ```
 export SAGEWORKS_BUCKET=mycompany-sageworks-bucket (or whatever this bucket is called)
+set SAGEWORKS_BUCKET=mycompany-sageworks-bucket # on Windows
+$Env:SAGEWORKS_BUCKET = "mycompany-sageworks-bucket" # on Windows (PowerShell)
 ```
 
 ### Windows PowerShell Instructions (for Anaconda Installs)
