@@ -1,14 +1,10 @@
-# Integrating AWS Single Sign-On (SSO) with IAM Roles
+# Assuming the SageWorks Role with both IAM and SSO Users
+IAM is the traditional user model for AWS. Recently AWS has adopted and encouraged Single Sign-On (SSO) which simplifies access management for AWS services and resources. This document outlines the process for configuring both tradition IAM and SSO users to assume the SageWorks role,
 
-AWS Single Sign-On (SSO) simplifies access management for AWS services and resources. This document outlines the process for configuring AWS SSO users to assume an IAM role, which includes setting up a trust relationship and assigning permission sets.
+### IAM Users: Creating a Trust Policy for the SageWorks-ExecutionRole
+Below is a **Broad** Trust Policy will allow all users of your AWS Account the ability to assume the SageWorksExecutionRole. If you'd like to limit the users, simply put a list of IAM users instead of the <AWS-ACCOUNT-ID>:root.
 
-## Trust Relationship for IAM Roles
-To allow AWS SSO users to assume an IAM role, the role must trust the AWS SSO service. This trust is established through a trust policy attached to the IAM role.
 
-### Creating a Broad Trust Policy for the SageWorks-ExecutionRole
-This is a **Broad** Trust Policy will allow all users of your AWS Account the ability to assume the SageWorksExecutionRole. 
-
-**Note:** If you have SSO users they will need to have their 'permission set' allow them to assume the SageWorksExecutionRole, see below for more details.
 ```json
 {
     "Version": "2012-10-17",
@@ -23,8 +19,9 @@ This is a **Broad** Trust Policy will allow all users of your AWS Account the ab
     ]
 }
 ```
-### Creating a SSO Group specific Trust Policy for the SageWorks-ExecutionRole
-This will set up a group specific Policy for SSO Users.
+
+## Creating a SSO Group specific Trust Policy for the SageWorks-ExecutionRole
+To allow AWS SSO users to assume the SageWorks role, the role must trust the AWS SSO service. This trust is established through a trust policy attached to the IAM role. The following policy will set up group specific access for SSO Users.
 
 **Note:** The group will have to have a 'permission set' that allow them to assume the SageWorksExecutionRole, see below for more details.
 
@@ -50,7 +47,7 @@ Obviously replace and **\<AWS-ACCOUNT-I\D>** and **\<GROUP-NAME\>** with your AW
 ```
 
 
-## Permission Sets for AWS SSO Groups
+### Permission Sets for AWS SSO Groups
 
 Permission sets define the permissions that users and groups have when they access AWS resources through AWS SSO. For a user to assume an IAM role, their permission set must include permissions to assume that role.
 
@@ -82,5 +79,5 @@ The process for an AWS SSO user to assume an IAM role is as follows:
 1. Permission Set Validation: AWS then confirms the user has the sts:AssumeRole permission for the IAM role within their assigned permission set.
 1. Role Assumption: If the trust policy and permission set allow it, the user assumes the IAM role and is granted the associated permissions.
 
-# Summary
+## Summary
 To successfully integrate AWS SSO with IAM roles, it's essential to configure both the trust policy of the IAM role and the permission sets of the AWS SSO users. Accurate configuration ensures that only authorized SSO users can assume the specified IAM roles, maintaining security while simplifying access management.
