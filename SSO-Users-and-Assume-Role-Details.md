@@ -6,43 +6,48 @@ AWS Single Sign-On (SSO) simplifies access management for AWS services and resou
 
 To allow AWS SSO users to assume an IAM role, the role must trust the AWS SSO service. This trust is established through a trust policy attached to the IAM role.
 
-### Creating a Trust Policy for an IAM Role
-
-The IAM role's trust policy must specify the AWS SSO service or federated users as a trusted entity. Below is an example trust policy that trusts a SAML provider for AWS SSO:
-
+### Creating a **Broad** Trust Policy for the SageWorks-ExecutionRole
+This Trust Policy will allow all user of your AWS Account the ability to assume the SageWorksExecutionRole. Note: If you have SSO users they will need to have their 'permission set' allow them to assume the SageWorksExecutionRole, see below for more details.
 ```json
 {
-  "Version": "2012-10-17",
-  "Statement": [
-    {
-      "_comment": "Allow AWS SSO users authenticated via SAML to assume the role.",
-      "Effect": "Allow",
-      "Principal": {
-        "Federated": "arn:aws:iam::<ACCOUNT_ID>:saml-provider/<SSO_SAML_PROVIDER>"
-      },
-      "Action": "sts:AssumeRoleWithSAML",
-      "Condition": {
-        "StringEquals": {
-          "SAML:aud": "https://signin.aws.amazon.com/saml"
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "arn:aws:iam::<AWS-ACCOUNT-ID>:root"
+            },
+            "Action": "sts:AssumeRole"
         }
-      }
-    },
-    {
-      "_comment": "Allow IAM users to assume the role (specify individuals for tighter control)",
-      "Effect": "Allow",
-      "Principal": {
-        "AWS": "arn:aws:iam::<ACCOUNT_ID>:root"
-      },
-      "Action": "sts:AssumeRole"
-    }
-  ]
+    ]
 }
+```
+### Creating a SSO Group specific Trust Policy for the SageWorks-ExecutionRole
+This will set up a group specific Policy for SSO Users. Note: The group will have to have a 'permission set' that allow them to assume the SageWorksExecutionRole, see below for more details.
 
+Obviously replace and **\<AWS-ACCOUNT-I\D>** and **\<GROUP-NAME\>** with your AWS specific account and SSO group name.
+```json
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "arn:aws:iam::<AWS-ACCOUNT-ID>:root"
+            },
+            "Action": "sts:AssumeRole",
+            "Condition": {
+                "ArnLike": {
+                    "aws:PrincipalArn": "arn:aws:iam::<AWS-ACCOUNT-ID>:role/aws-reserved/sso.amazonaws.com/*/AWSReservedSSO_<GROUP-NAME>_*"
+                }
+            }
+        }
+    ]
+}
 ```
 
-Replace `<ACCOUNT_ID>` with your AWS account ID and `<SSO_SAML_PROVIDER>` with the identifier for your SSO SAML provider.
 
-## Permission Sets for AWS SSO
+## Permission Sets for AWS SSO Groups
 
 Permission sets define the permissions that users and groups have when they access AWS resources through AWS SSO. For a user to assume an IAM role, their permission set must include permissions to assume that role.
 
@@ -52,19 +57,16 @@ The following JSON structure illustrates a permission set that grants a user the
 
 ```json
 {
-  "Version": "2012-10-17",
-  "Statement": [
-    {
-      "Effect": "Allow",
-      "Action": "sts:AssumeRole",
-      "Resource": "arn:aws:iam::<ACCOUNT_ID>:role/<ROLE_NAME>"
-    }
-  ]
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": "sts:AssumeRole",
+            "Resource": "arn:aws:iam::*:role/SageWorks-ExecutionRole"
+        }
+    ]
 }
 ```
-
-
-Replace <ACCOUNT_ID> with your AWS account ID and <ROLE_NAME> with the name of the IAM role that you want SSO users to assume.
 
 # Role Assumption Process
 The process for an AWS SSO user to assume an IAM role is as follows:
