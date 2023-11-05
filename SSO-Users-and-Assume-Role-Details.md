@@ -56,7 +56,7 @@ Permission sets define the permissions that users and groups have when they acce
 
 ### Example Permission Set for Role Assumption
 
-The following JSON structure illustrates a permission set that grants a user the ability to assume a specific IAM role:
+The following JSON illustrates a permission set that grants a SSO Group the ability to assume the SageWorks role:
 
 ```json
 {
