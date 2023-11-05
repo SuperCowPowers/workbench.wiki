@@ -3,11 +3,11 @@
 AWS Single Sign-On (SSO) simplifies access management for AWS services and resources. This document outlines the process for configuring AWS SSO users to assume an IAM role, which includes setting up a trust relationship and assigning permission sets.
 
 ## Trust Relationship for IAM Roles
-
 To allow AWS SSO users to assume an IAM role, the role must trust the AWS SSO service. This trust is established through a trust policy attached to the IAM role.
 
-### Creating a **Broad** Trust Policy for the SageWorks-ExecutionRole
-This Trust Policy will allow all user of your AWS Account the ability to assume the SageWorksExecutionRole. Note: If you have SSO users they will need to have their 'permission set' allow them to assume the SageWorksExecutionRole, see below for more details.
+### Creating a Broad Trust Policy for the SageWorks-ExecutionRole
+This is a **Broad** Trust Policy will allow all users of your AWS Account the ability to assume the SageWorksExecutionRole. 
+Note: If you have SSO users they will need to have their 'permission set' allow them to assume the SageWorksExecutionRole, see below for more details.
 ```json
 {
     "Version": "2012-10-17",
