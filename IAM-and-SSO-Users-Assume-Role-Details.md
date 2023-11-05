@@ -25,7 +25,7 @@ To allow AWS SSO users to assume the SageWorks role, the role must trust the AWS
 
 **Note:** The group will have to have a 'permission set' that allow them to assume the SageWorksExecutionRole, see below for more details.
 
-Obviously replace and **\<AWS-ACCOUNT-I\D>** and **\<GROUP-NAME\>** with your AWS specific account and SSO group name.
+Obviously replace and **\<AWS-ACCOUNT-ID\>** and **\<GROUP-NAME\>** with your AWS specific account and SSO group name.
 ```json
 {
     "Version": "2012-10-17",
