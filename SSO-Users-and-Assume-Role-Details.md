@@ -15,6 +15,7 @@ The IAM role's trust policy must specify the AWS SSO service or federated users 
   "Version": "2012-10-17",
   "Statement": [
     {
+      "_comment": "Allow AWS SSO users authenticated via SAML to assume the role.",
       "Effect": "Allow",
       "Principal": {
         "Federated": "arn:aws:iam::<ACCOUNT_ID>:saml-provider/<SSO_SAML_PROVIDER>"
@@ -25,9 +26,18 @@ The IAM role's trust policy must specify the AWS SSO service or federated users 
           "SAML:aud": "https://signin.aws.amazon.com/saml"
         }
       }
+    },
+    {
+      "_comment": "Allow IAM users within the AWS account to assume the role (specify individuals for tighter control)",
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": "arn:aws:iam::<ACCOUNT_ID>:root"
+      },
+      "Action": "sts:AssumeRole"
     }
   ]
 }
+
 ```
 
 Replace `<ACCOUNT_ID>` with your AWS account ID and `<SSO_SAML_PROVIDER>` with the identifier for your SSO SAML provider.
