@@ -2,8 +2,7 @@
 IAM is the traditional user model for AWS. Recently AWS has adopted and encouraged Single Sign-On (SSO) which simplifies access management for AWS services and resources. This document outlines the process for configuring both tradition IAM and SSO users to assume the SageWorks role,
 
 ### IAM Users: Creating a Trust Policy for the SageWorks-ExecutionRole
-Below is a **Broad** Trust Policy will allow all users of your AWS Account the ability to assume the SageWorksExecutionRole. If you'd like to limit the users, simply put a list of IAM users instead of the <AWS-ACCOUNT-ID>:root.
-
+Below is a **Broad** Trust Policy will allow all users of your AWS Account the ability to assume the SageWorksExecutionRole. 
 
 ```json
 {
@@ -13,6 +12,26 @@ Below is a **Broad** Trust Policy will allow all users of your AWS Account the a
             "Effect": "Allow",
             "Principal": {
                 "AWS": "arn:aws:iam::<AWS-ACCOUNT-ID>:root"
+            },
+            "Action": "sts:AssumeRole"
+        }
+    ]
+}
+```
+
+If you'd like to limit the users, simply put a list of IAM users instead of the <AWS-ACCOUNT-ID>:root.
+
+```json
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": [
+                    "arn:aws:iam::<AWS-ACCOUNT-ID>:user/UserName1",
+                    "arn:aws:iam::<AWS-ACCOUNT-ID>:user/UserName2"
+                ]
             },
             "Action": "sts:AssumeRole"
         }
