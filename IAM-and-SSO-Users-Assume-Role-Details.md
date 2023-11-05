@@ -1,4 +1,4 @@
-# Assuming the SageWorks Role with both IAM and SSO Users
+## Assuming the SageWorks Role with both IAM and SSO Users
 IAM is the traditional user model for AWS. Recently AWS has adopted and encouraged Single Sign-On (SSO) which simplifies access management for AWS services and resources. This document outlines the process for configuring both tradition IAM and SSO users to assume the SageWorks role,
 
 ### IAM Users: Creating a Trust Policy for the SageWorks-ExecutionRole
