@@ -28,7 +28,7 @@ The IAM role's trust policy must specify the AWS SSO service or federated users 
       }
     },
     {
-      "_comment": "Allow IAM users in AWS account to assume the role (specify individuals for tighter control)",
+      "_comment": "Allow IAM users to assume the role (specify individuals for tighter control)",
       "Effect": "Allow",
       "Principal": {
         "AWS": "arn:aws:iam::<ACCOUNT_ID>:root"
