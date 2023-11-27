@@ -5,27 +5,46 @@ The Web Interface for the SageWorks Dashboard has the ability to use ‘Plugins�
 Each plugin class inherits from the SageWorks PluginInterface class and needs to set two attributes and implement two methods. These requirements are set so that each Plugin will conform to the Sageworks infrastructure; if the required attributes and methods aren’t included in the class definition, errors will be raised during tests and at runtime.
 
 ```python
-from sageworks.web_components.plugin_interface import PluginInterface, PluginType
+
+# SageWorks Imports
+from sageworks.web_components.plugin_interface import PluginInterface, PluginType, PluginInputType
 
 class MyPlugin(PluginInterface):
     """My Awesome Component"""
 
-    # Initialize the required attributes"""
+    """Initialize this Plugin Component Class with required attributes"""
     plugin_type = PluginType.MODEL
     plugin_input_type = PluginInputType.MODEL_DETAILS
-    
-    # Implement the two methods
-    def create_component(self, component_id: str) -> ComponentInterface.ComponentTypes:
-        < Function logic which creates a Dash Component (Union[dcc.Graph, dash_table.DataTable, dcc.Markdown, html.Div]) >
-        return dcc.Graph(id=component_id, figure=self.waiting_figure())
 
-    def generate_component_figure(self, figure_input: PluginInputType) -> ComponentInterface.FigureTypes:
-        < Function logic which creates a figure (go.Figure) 
-        return figure
+    def create_component(self, component_id: str) -> dcc.Graph:
+        """Create a Turbo Component without any data.
+        Args:
+            component_id (str): The ID of the web component
+        Returns:
+            dcc.Graph: My Plugin Component (can also be dash_table.DataTable, dcc.Markdown or html.Div)
+        """
+        < some code > 
+        < return a dcc.Graph with id=component_id>
+
+
+    def generate_component_figure(self, model_details: dict) -> go.Figure:
+        """Create a Turbo Figure for the numeric columns in the dataframe.
+        Args:
+            model_details (dict): The model details dictionary (see Model.details())
+        Returns:
+            go.Figure: A Figure object containing the confusion matrix.
+        """
+        < some code>
+        < return a go.Figure >
 ```
   
 
 ### Required Attributes
+
+```
+    plugin_type = PluginType.MODEL
+    plugin_input_type = PluginInputType.MODEL_DETAILS
+```
 
 The class variable plugin_type determines what type of plugin the MyPlugin class is. This variable is inspected during plugin loading at runtime in order to load the plugin to the correct artifact page in the Sageworks dashboard. The PluginType class can be DATA_SOURCE, FEATURE_SET, MODEL, or ENDPOINT.
 
@@ -34,6 +53,12 @@ The class variable plugin_input_type is used to control what kind of figure inpu
 
 ### Required Methods
 
+```
+    def create_component(self, component_id: str) -> dcc.Graph:
+
+    def generate_component_figure(self, model_details: dict) -> go.Figure:
+```
+These methods are required to be implemented, basically `create_component` creates the container and `generate_component_figure` fills the container. As noted above `create_component` can also return a dash_table.DataTable, dcc.Markdown or html.Div.
 
 
 ### Unit Test for Plugin
