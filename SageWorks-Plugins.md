@@ -41,7 +41,7 @@ class MyPlugin(PluginInterface):
 
 ### Required Attributes
 
-```
+``` python
     plugin_type = PluginType.MODEL
     plugin_input_type = PluginInputType.MODEL_DETAILS
 ```
@@ -53,11 +53,12 @@ The class variable plugin_input_type is used to control what kind of figure inpu
 
 ### Required Methods
 
-```
+``` python
     def create_component(self, component_id: str) -> dcc.Graph:
 
     def generate_component_figure(self, model_details: dict) -> go.Figure:
 ```
+
 These methods are required to be implemented, basically `create_component` creates the container and `generate_component_figure` fills the container. As noted above `create_component` can also return a dash_table.DataTable, dcc.Markdown or html.Div.
 
 
