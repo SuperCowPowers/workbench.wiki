@@ -20,6 +20,8 @@ This page is for storing images/videos that we might include in the Readme or do
 <img width="300" alt="sageworks_new_light" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/ed2ed1bd-e2d8-49a1-b350-b2e19e2b7832">
 
 <img width="300" alt="sageworks_new_light_sm" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/5f8b32a2-ed72-45f2-bd96-91b7bbbccff4">
+<img width="300" alt="sageworks_datasources" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/9126bbe7-902e-409e-9caa-570b054b69e6">
+
 
 
 
