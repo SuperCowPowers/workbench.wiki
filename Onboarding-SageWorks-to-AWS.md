@@ -13,39 +13,12 @@ Either of these options are fully supported, but we highly suggest a NEW account
 - **AWS Cost Accounting:** Monitor and Track all those new ML Pipelines that your team creates with SageWorks :)
 
 ## Setting up Users and Groups
-If you're AWS Account already has users and groups set up you can skip this but here's our recommendations on setting up [SSO Users and Groups](SSO-Users-and-Group-Setup)
+If your AWS Account already has users and groups set up you can skip this but here's our recommendations on setting up [SSO Users and Groups](SSO-Users-and-Group-Setup)
 
 ## Onboarding SageWorks to your AWS Account
 - Pulling down the SageWorks Repo
   ```
   git clone https://github.com/SuperCowPowers/sageworks.git
-  ```
-- Install SageWorks into your Python Environment (Python 3.10 or newer is required)
-  ```
-  cd sageworks
-  pip install -e .
-  ```
-
-## Changing Configuration
-- Copy the SageWorks Configuration file
-  ```
-  mkdir -p ~/.config/sageworks
-  cp config/sageworks_config.ini ~/.config/sageworks/.
-  ```
-- Edit the configuration file to set the values for your AWS Account
-  
-**Note:** The bucket name below MUST BE globally unique (we often use `<company_name>-sageworks`)
-
-  ```
-  > vi ~/.config/sageworks/sageworks_config.ini
-  [SAGEWORKS_AWS]
-  S3_BUCKET_NAME=FILL_IN_S3_BUCKET
-  SAGEWORKS_ROLE_NAME=SageWorks-ExecutionRole
-
-  [SAGEWORKS_REDIS]
-  HOST=localhost
-  PORT=6379
-  PASSWORD=
   ```
 
 ## SageWorks uses AWS Python CDK for Deployments into AWS
@@ -60,13 +33,14 @@ For more information on Linux installs see [Digital Ocean NodeJS](https://www.di
 
 ## Deploying the SageWorks Stack into your AWS Account
 
-**Note:** Activate your AWS Account that's used for SageWorks deployment. You can do `export AWS_PROFILE=<blah>`
-
+**Note:** Activate your AWS Account that's used for SageWorks deployment. 
 **Note2:** For this one time install you should use an Admin Account (or an account that had permissions to create/update AWS Stacks)
+**Note3:** The bucket name below MUST BE globally unique (we often use `<company_name>-sageworks`)
 
   ```
-  setenv AWS_PROFLE=<aws_admin_account>
-  cd sageworks/aws_setup/sageworks_cdk
+  cd sageworks/aws_setup/sageworks_core
+  export AWS_PROFLE=<aws_admin_account>
+  export SAGEWORKS_BUCKET=<name of your S3 bucket> (see note** below)
   pip install -r requirements.txt
   cdk bootstrap
   cdk synth
