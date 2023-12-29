@@ -48,7 +48,7 @@ For more information on Linux installs see [Digital Ocean NodeJS](https://www.di
   cd sageworks/aws_setup/sageworks_core
   export AWS_PROFLE=<aws_admin_account>
   export SAGEWORKS_BUCKET=<name of your S3 bucket>
-  export SAGEWORKS_SSO_GROUP=DataScientist (optional: for AWS SSO Groups)
+  (optional) export SAGEWORKS_SSO_GROUP=DataScientist (or whatever SSO group)
   pip install -r requirements.txt
   cdk bootstrap
   cdk deploy
@@ -58,8 +58,9 @@ For more information on Linux installs see [Digital Ocean NodeJS](https://www.di
 After setting up SageWorks config/AWS Account you can run this test/checking script. If the results ends with `INFO AWS Account Clamp: AOK!` you're in good shape. If not feel free to contact us on [Discord](https://discord.gg/WHAJuz8sw8) and we'll get it straightened out for you :)
 
 ```
-❯ In the sageworks/aws_setup directory (one up from sageworks_sandbox)
-❯ python aws_account_check.py
+pip install sageworks
+cd sageworks/aws_setup
+python aws_account_check.py
 <lot of print outs for various checks>
 2023-04-12 11:17:09 (aws_account_check.py:48) INFO AWS Account Clamp: AOK!
 ```
