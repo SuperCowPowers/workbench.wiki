@@ -16,17 +16,23 @@ Either of these options are fully supported, but we highly suggest a NEW account
 If your AWS Account already has users and groups set up you can skip this but here's our recommendations on setting up [SSO Users and Groups](SSO-Users-and-Group-Setup)
 
 ## Onboarding SageWorks to your AWS Account
-- Pulling down the SageWorks Repo
+Pulling down the SageWorks Repo
   ```
   git clone https://github.com/SuperCowPowers/sageworks.git
   ```
 
 ## SageWorks uses AWS Python CDK for Deployments into AWS
 If you don't have AWS cdk already installed you can do these steps:
+
+Mac
   ```
-  [Mac] brew install node 
-  [Linux] sudo apt install nodejs
-  npm install -g aws-cdk (might need to sudo this if on Linux)
+  brew install node 
+  npm install -g aws-cdk
+  ```
+Linux
+  ```
+  sudo apt install nodejs
+  sudo npm install -g aws-cdk
   ```
 For more information on Linux installs see [Digital Ocean NodeJS](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04)
 
@@ -40,10 +46,10 @@ For more information on Linux installs see [Digital Ocean NodeJS](https://www.di
   ```
   cd sageworks/aws_setup/sageworks_core
   export AWS_PROFLE=<aws_admin_account>
-  export SAGEWORKS_BUCKET=<name of your S3 bucket> (see note** below)
+  export SAGEWORKS_BUCKET=<name of your S3 bucket>
+  export SAGEWORKS_SSO_GROUP=DataScientist (optional: for AWS SSO Groups)
   pip install -r requirements.txt
   cdk bootstrap
-  cdk synth
   cdk deploy
   ```
 
