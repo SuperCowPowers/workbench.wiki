@@ -28,7 +28,12 @@ This page is for storing images/videos that we might include in the Readme or do
 
 <img width="300" alt="api_docs_clipped" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/01dc4aeb-b3f2-4ee5-bae4-2b1ea09037b3">
 
+<img width="584" alt="api_docs_cropped" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/bf0e8591-75d4-44c1-be05-4bfdee4b7186">
+
+
 <img width="300" alt="sageworks_models" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/0c5cc2f8-bcc2-406d-a66e-32dcbad0cc25">
 
 <img width="300" alt="Ssageworks_endpoints" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/b5eab741-2c23-4c5e-9495-15fd3ea8155c">
+
+
 
