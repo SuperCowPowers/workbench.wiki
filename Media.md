@@ -38,3 +38,4 @@ This page is for storing images/videos that we might include in the Readme or do
 
 <img width="300" alt="glue_job_setup" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/43ee081b-b5f9-497c-a75b-6f7642c5a2b4">
 
+<img width="300" alt="glue_job_setup_sm" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/f367aac4-b2e8-4229-82dc-6a5d10c19832">
