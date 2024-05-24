@@ -46,5 +46,8 @@ This page is for storing images/videos that we might include in the Readme or do
 <img width="348" alt="glue_job_setup_sm" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/64b72d12-e5d6-411a-9ce5-a64926afceea">
 <img width="300" alt="Screenshot 2024-04-27 at 2 56 30 PM" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/4cdd3700-a9d8-441f-a27d-3da1038c7c4d">
 
+<img width="361" alt="scp_logo_trans" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/92131be3-b148-4044-8f3a-0d87c2f812b6">
+
+
 
 
