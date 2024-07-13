@@ -48,7 +48,5 @@ This page is for storing images/videos that we might include in the Readme or do
 
 <img width="361" alt="scp_logo_trans" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/92131be3-b148-4044-8f3a-0d87c2f812b6">
 
-<img width="350" alt="private_saas_comparison" src="https://github.com/SuperCowPowers/sageworks/8ad9c781-f222-4ab3-9e45-6d07a3977f44">
-
-
+<img width="350" alt="private_saas_comparison" src="https://github.com/SuperCowPowers/sageworks/assets/8ad9c781-f222-4ab3-9e45-6d07a3977f44">
 
