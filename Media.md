@@ -49,3 +49,5 @@ This page is for storing images/videos that we might include in the Readme or do
 <img width="361" alt="scp_logo_trans" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/92131be3-b148-4044-8f3a-0d87c2f812b6">
 
 <img width="350" alt="private_saas_comparison_sm" src="https://github.com/user-attachments/assets/2f6d3724-e340-4a70-bb97-d05383917cfe">
+<img width="350" alt="lambda_layer" src="https://github.com/user-attachments/assets/7d0e2fbe-b907-42bc-96bd-3b274d94c3de">
+
