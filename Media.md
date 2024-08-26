@@ -52,3 +52,5 @@ This page is for storing images/videos that we might include in the Readme or do
 <img width="350" alt="lambda_layer" src="https://github.com/user-attachments/assets/7d0e2fbe-b907-42bc-96bd-3b274d94c3de">
 
 <img width="350" alt="lambda_bucket" src="https://github.com/user-attachments/assets/a5afdaff-188f-45ca-bd66-1ab62d7b0b2a">
+<img width="350" alt="cloud_watch" src="https://github.com/user-attachments/assets/a7778232-08db-4950-952c-dd8de650bae8">
+
