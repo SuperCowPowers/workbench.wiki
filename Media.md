@@ -55,4 +55,12 @@ This page is for storing images/videos that we might include in the Readme or do
 <img width="350" alt="aws_sageworks_log_group" src="https://github.com/user-attachments/assets/a7778232-08db-4950-952c-dd8de650bae8">
 <img width="350" alt="cloud_watch" src="https://github.com/user-attachments/assets/820817de-8f32-47e8-98dc-f3d3f415b2ea">
 
+<img width="350" alt="custom_quartz" src="https://github.com/user-attachments/assets/cfd6de53-045c-476b-afb3-8fda74d1ce72" />
+<img width="350" alt="custom_dark" src="https://github.com/user-attachments/assets/c1aa176b-3e3e-4067-a969-b50111092e66" />
+<img width="350" alt="theme_quartz_dark" src="https://github.com/user-attachments/assets/5b01ec64-8d56-43bf-96c5-7da8ec48f527" />
+<img width="350" alt="theme_quartz" src="https://github.com/user-attachments/assets/8a59be19-0c5d-42c6-9922-feafb1a1eecd" />
+<img width="350" alt="theme_light" src="https://github.com/user-attachments/assets/b63a0789-c144-4048-afb6-f03e3d993680" />
+<img width="350" alt="theme_dark" src="https://github.com/user-attachments/assets/82ab4eab-0688-4b93-ad8e-9b954564777b" />
+
+
 
