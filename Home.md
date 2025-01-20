@@ -1,7 +1,7 @@
-# Welcome to SageWorks
-SageWorks is powered by AWS® but **focused on Science!**
+# Welcome to Workbench
+Workbench is powered by AWS® but **focused on Science!**
 
-For all documentation visit: [SageWorks Documentation](https://supercowpowers.github.io/sageworks/). 
+For all documentation visit: [Workbench Documentation](https://supercowpowers.github.io/workbench/). 
 
-If you need any help with SageWorks setup and development feel free to contact us a [sageworks@supercowpowers.com](mailto:sageworks@supercowpowers.com) or on [Discord](https://discord.gg/WHAJuz8sw8) and we're happy to help you for FREE.
+If you need any help with SageWorks setup and development feel free to contact us a [workbench@supercowpowers.com](mailto:workbench@supercowpowers.com) or on [Discord](https://discord.gg/WHAJuz8sw8) and we're happy to help you for FREE.
 
