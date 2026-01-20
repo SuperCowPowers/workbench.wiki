@@ -12,7 +12,8 @@ This page is for storing images/videos that we might include in the Readme or do
 
 <img width="300" alt="AQSol_EDA" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/df2f1b90-9e6f-4dbb-9490-ad75545e630f">
 
-<img width="300" alt="aqsol_eda_crop" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/130f986c-8984-4e1e-926a-174b270279d7">
+<img width="300" alt="aqsol_eda_crop" src="https://github.com/SuperCowPowers/sagework
+
 <img width="300" alt="sageworks_pipeline" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/aebbc74a-e548-45dc-ace0-f43f0033571c">
 
 <img width="300" alt="sageworks_pipeline_white" src="https://github.com/SuperCowPowers/sageworks/assets/4806709/47cc5739-971c-48c3-9ef6-fd8370e3ec57">
@@ -62,6 +63,7 @@ This page is for storing images/videos that we might include in the Readme or do
 <img width="350" alt="theme_light" src="https://github.com/user-attachments/assets/b63a0789-c144-4048-afb6-f03e3d993680" />
 <img width="350" alt="theme_dark" src="https://github.com/user-attachments/assets/82ab4eab-0688-4b93-ad8e-9b954564777b" />
 <img width="350" alt="chemprop_with_molecule" src="https://github.com/user-attachments/assets/a36c6eff-c464-4c9a-9859-a45cd7e35145" />
-
+<img width="350" alt="chemprop_2" src="https://github.com/user-attachments/assets/d65ec1da-e04e-44fe-8782-4da0fb50588a" />
+s/assets/4806709/130f986c-8984-4e1e-926a-174b270279d7">
 <img width="350" alt="chemprop_feature_set" src="https://github.com/user-attachments/assets/aced87a1-bb24-48b4-85bd-dbab3afb5ad9" />
 
