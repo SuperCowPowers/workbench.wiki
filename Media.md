@@ -64,6 +64,5 @@ This page is for storing images/videos that we might include in the Readme or do
 <img width="350" alt="theme_dark" src="https://github.com/user-attachments/assets/82ab4eab-0688-4b93-ad8e-9b954564777b" />
 <img width="350" alt="chemprop_with_molecule" src="https://github.com/user-attachments/assets/a36c6eff-c464-4c9a-9859-a45cd7e35145" />
 <img width="350" alt="chemprop_2" src="https://github.com/user-attachments/assets/d65ec1da-e04e-44fe-8782-4da0fb50588a" />
-s/assets/4806709/130f986c-8984-4e1e-926a-174b270279d7">
 <img width="350" alt="chemprop_feature_set" src="https://github.com/user-attachments/assets/aced87a1-bb24-48b4-85bd-dbab3afb5ad9" />
 
